@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T11:30:30Z",
+  "generated_at": "2026-11-29T12:32:11Z",
   "knowledge_version": "59c6b377ca3d4f70",
   "agent": "Arcade Intelligence",
   "programme_events": [
@@ -287,7 +287,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-10-12T06:31:43.163Z",
-      "last_observed_at": "2026-11-29T10:35:31Z",
+      "last_observed_at": "2026-11-29T12:32:07Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/swag-drop-the-arcade-popup-pro/403522"
