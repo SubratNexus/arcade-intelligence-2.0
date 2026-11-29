@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T06:04:19Z",
+  "generated_at": "2026-11-29T07:18:20Z",
   "knowledge_version": "c51313c9e2f591b6",
   "agent": "Arcade Intelligence",
   "programme_events": [
@@ -12,7 +12,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-26T09:09:03.484Z",
-      "last_observed_at": "2026-11-28T14:55:44Z",
+      "last_observed_at": "2026-11-29T07:18:15Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/swag-drop-the-arcade-polo-t-shirt/417386"
@@ -117,7 +117,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-13T18:11:36.414Z",
-      "last_observed_at": "2026-11-26T20:09:16Z",
+      "last_observed_at": "2026-11-29T07:18:17Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/swag-drop-the-arcade-vacuum-tumbler/413540"
@@ -151,7 +151,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-08T04:02:57.386Z",
-      "last_observed_at": "2026-11-26T20:09:17Z",
+      "last_observed_at": "2026-11-29T07:18:14Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/swag-drop-the-arcade-techpack/411969"
@@ -185,7 +185,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-03T08:42:54.507Z",
-      "last_observed_at": "2026-11-26T20:09:22Z",
+      "last_observed_at": "2026-11-29T07:18:11Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/swag-drop-the-arcade-lumisnap-magnetic-fill-light/410531"
@@ -287,7 +287,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-10-12T06:31:43.163Z",
-      "last_observed_at": "2026-11-26T20:09:27Z",
+      "last_observed_at": "2026-11-29T07:18:12Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/swag-drop-the-arcade-popup-pro/403522"
