@@ -302,7 +302,7 @@
       "evidence_score_note": "Heuristic evidence indicator, not a probability or guarantee.",
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-03T08:42:54.507Z",
-      "last_observed_at": "2026-11-29T07:18:11Z",
+      "last_observed_at": "2026-11-29T10:35:32Z",
       "source_count": 1,
       "independent_source_domains": [
         "discuss.google.dev"
@@ -473,7 +473,7 @@
       "evidence_score_note": "Heuristic evidence indicator, not a probability or guarantee.",
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-10-12T06:31:43.163Z",
-      "last_observed_at": "2026-11-29T07:18:12Z",
+      "last_observed_at": "2026-11-29T10:35:31Z",
       "source_count": 1,
       "independent_source_domains": [
         "discuss.google.dev"
@@ -1166,5 +1166,5 @@
       ]
     }
   ],
-  "updated_at": "2026-11-29T07:18:20Z"
+  "updated_at": "2026-11-29T10:35:36Z"
 }
