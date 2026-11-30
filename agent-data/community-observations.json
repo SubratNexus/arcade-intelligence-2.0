@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T11:41:26Z",
+  "updated_at": "2026-11-30T15:14:09Z",
   "observations": [
     {
       "observation_id": "discourse:298441",
@@ -417,7 +417,7 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/swag-drop-the-arcade-backpack/399232",
       "published_at": "2026-09-24T03:03:56.031Z",
-      "last_activity_at": "2026-10-23T07:09:22.652Z",
+      "last_activity_at": "2026-11-30T14:39:58.436Z",
       "title": "Swag Drop: The Arcade Backpack",
       "text_excerpt": "We’ve all had that moment: you step outside after a productive day of building, feel those first surprise raindrops, and instantly glance down at your backpack thinking, “Please tell me that fabric is thicker than it looks.” When your laptop holds your work, your projects, and your best ideas, peace of mind matters. That’s why for our next swag drop, we designed a companion that’s as dependable as the infrastructure you build on: The Arcade Backpack. Available right at the Ranger Tier , here is why this thoughtfully designed pack is ready to become your favorite everyday carry: Ready for unexpected weather: Crafted from water-resistant polyester, giving you real reassurance when a sunny afternoon turns into a drizzly commute. Cushioned care for your laptop: Features two main zip compartments, including a dedicated, generously padded sleeve to keep laptops up to 15 inches safe and snug. All-day breathable comfort: Padded, ergonomic shoulder straps paired with a ventilated mesh back panel keep air flowing naturally so your commute feels effortless. Room for the Daily Grind: Sized just right for daily carry, it offers plenty of room to stash your everyday essentials, tech gear, and notebooks, alongside an exterior zippered pocket for quick, on-the-go access. Smart, understated design: Finished in a clean black-and-grey color blocked palette with subtle Google Cloud branding that transitions seamlessly from campus to the office. Each completed challenge moves you closer to the Ranger Tier. Stay curious, keep racking up badges, and we’ll celebrate the win together! See You In The Cloud.",
       "event_type": "swag_drop",
@@ -436,7 +436,7 @@
         }
       ],
       "first_seen_at": "2026-11-26T20:09:10Z",
-      "last_seen_at": "2026-11-26T20:09:30Z",
+      "last_seen_at": "2026-11-30T15:14:03Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     },
     {
@@ -682,14 +682,14 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/arcade-build-a-thon-deploy-your-ai-agent/416349",
       "published_at": "2026-11-23T11:05:24.595Z",
-      "last_activity_at": "2026-11-26T19:04:51.281Z",
+      "last_activity_at": "2026-11-30T14:39:35.971Z",
       "title": "Arcade Build-a-thon: Deploy Your AI Agent",
       "text_excerpt": "We are getting really close to the end of the Google Skills Arcade 2026 season, and honestly, it’s the best time to make one final push so you can finish the year on a massive high. With how fast AI is moving right now, it is super easy to get stuck just reading articles or watching tutorials without actually making anything. If you’ve been wanting to finally move past the theory and build something real with your own hands, the new Arcade Build-a-thon: Deploy Your AI Agent is live—and it is genuinely worth your time. IMG_2653 512×382 331 KB If you were part of the Arcade Facilitator Program 2026 and tackled the Bonus Milestone , you already know how satisfying it feels to get your own AI agent up and running. Whether you loved that milestone and want to keep building, or you missed out back then and want your shot at it now, this Build-a-thon is the best way to jump in. Instead of just clicking through standard quizzes, this course actually walks you through the process of building, configuring, and deploying your very own working AI agent from the ground up. You get to see how the pieces fit together in a real cloud environment and walk away with a project you actually built yourself. Why you don’t want to sleep on this before the 2026 season wraps up: 7 Points on the Table (6 + 1): Get 6 Arcade Points for building and deploying your agent, plus 1 easy bonus point just for sharing your creation on social media with #GoogleCloud #GEAR #ArcadeBuildathon . Boost Your Tier: If you are sitting at the Ranger, Trooper, or Champion tier, those 7 points are a solid boost to help you jump up a tier before the clock runs out on the season. Lock In Your Spot: If you’re already at the Legend tier, this is your chance to comfortably pad your lead at the top before the final cutoff. We’ve all put in a lot of work this season, so don’t leave those 7 Arcade Points sitting there right at the end. Hop on over to the Google Skills Arcade page to check out all the details and get started—and once your agent is up and running, definitely share it so we can see what you built! See you in the Cloud! Please note: The Arcade Games for November will end on November 24, 2026.",
       "event_type": "bonus_event",
       "publisher_authority": "google_staff_group",
       "is_google_staff_author": true,
       "author_verification_method": "discourse_google_staff_group",
-      "reply_count": 10,
+      "reply_count": 11,
       "discussion_signals": {
         "positive_report_phrase_hits": 0,
         "negative_or_uncertain_phrase_hits": 1
@@ -701,7 +701,7 @@
         }
       ],
       "first_seen_at": "2026-11-26T20:09:10Z",
-      "last_seen_at": "2026-11-26T20:09:13Z",
+      "last_seen_at": "2026-11-30T15:14:05Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     },
     {
@@ -711,7 +711,7 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/swag-drop-the-arcade-polo-t-shirt/417386",
       "published_at": "2026-11-26T09:09:03.484Z",
-      "last_activity_at": "2026-11-30T11:27:36.456Z",
+      "last_activity_at": "2026-11-30T14:37:50.764Z",
       "title": "Swag Drop: The Arcade Polo T-Shirt",
       "text_excerpt": "You asked for it, so we brought it back. By popular community demand, the classic Arcade Polo T-Shirt has returned to the Arcade Prize Counter. If you’ve put in the hours to reach the Arcade Trooper or Arcade Ranger tier, this one’s unlocked for you. It’s a timeless black polo featuring the Google Cloud logo—a step up from your standard tee, without sacrificing comfort. Comfortable for long sessions: Made from soft, breathable fabric that keeps you comfortable whether you’re deep into a hands-on lab, sitting through a virtual workshop, or working at your desk. Sharp, everyday style: A clean black polo works just about anywhere. Wear it to a local tech meetup, a weekend hackathon, an office day, or casual catch-ups with friends. A nod to what you’ve built: No loud graphics or over-the-top designs—just a classic, well-fitted polo that shows you’re part of the Google Skills Arcade Community. Remember, every challenge you wrap up and badge you collect right now counts toward locking down this gear! See you in the Cloud!",
       "event_type": "swag_drop",
@@ -730,7 +730,7 @@
         }
       ],
       "first_seen_at": "2026-11-26T20:09:10Z",
-      "last_seen_at": "2026-11-30T11:41:23Z",
+      "last_seen_at": "2026-11-30T15:14:06Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     }
   ]
