@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T16:38:17Z",
+  "updated_at": "2026-11-30T17:40:34Z",
   "observations": [
     {
       "observation_id": "discourse:298441",
@@ -479,14 +479,14 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/swag-drop-the-arcade-popup-pro/403522",
       "published_at": "2026-10-12T06:31:43.163Z",
-      "last_activity_at": "2026-11-30T16:06:59.535Z",
+      "last_activity_at": "2026-11-30T16:38:27.241Z",
       "title": "Swag Drop: The Arcade PopUp Pro",
       "text_excerpt": "If you’ve spent any time working from an airport gate, a crowded coffee shop, or your morning commute, you already know the pain: you need one specific cable, and it’s either buried at the bottom of your bag or sitting on your desk at home. For our third swag drop of 2026, we’re fixing that headache completely with the Arcade PopUp Pro. Think of it as the ultimate pocket toolkit for anyone who lives out of a laptop bag. Added into the Champion and Legend Tiers , here is why you’ll want this in your everyday carry: Every connector you actually need: A tough braided USB-C to USB-C fast-charging cable, plus swappable adapters for Lightning, Micro-USB, and USB-A. Whatever port you run into, you’re covered. Fidget-friendly click: It opens with a spring-loaded pop that is honestly just fun to click open and shut while you’re thinking through a problem. Built-in phone stand: Pops open to hold your phone upright or sideways, so you can prop it up next to your monitor or watch something hands-free on a flight. The little things you always lose: Built-in slots for a spare Nano SIM and Micro SD card, plus an ejector pin right where you can find it when you travel. Zero bulk: It’s barely an inch thick, weighs next to nothing, and has a sturdy little braided loop so you can clip it to your pack or slide it into your pocket. Every challenge you wrap up and badge you collect right now counts toward locking down this gear. Keep that momentum going! See You In The Cloud",
       "event_type": "swag_drop",
       "publisher_authority": "google_staff_group",
       "is_google_staff_author": true,
       "author_verification_method": "discourse_google_staff_group",
-      "reply_count": 27,
+      "reply_count": 28,
       "discussion_signals": {
         "positive_report_phrase_hits": 0,
         "negative_or_uncertain_phrase_hits": 0
@@ -498,7 +498,7 @@
         }
       ],
       "first_seen_at": "2026-11-26T20:09:10Z",
-      "last_seen_at": "2026-11-30T16:38:14Z",
+      "last_seen_at": "2026-11-30T17:40:31Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     },
     {
@@ -624,7 +624,7 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/swag-drop-the-arcade-vacuum-tumbler/413540",
       "published_at": "2026-11-13T18:11:36.414Z",
-      "last_activity_at": "2026-11-29T06:15:02.669Z",
+      "last_activity_at": "2026-11-30T17:07:13.611Z",
       "title": "Swag Drop: The Arcade Vacuum Tumbler",
       "text_excerpt": "Some status updates and rewards mean more than just a box arriving at your door—they’re a quiet nod to the fact that someone noticed the late nights, the heavy lifting, and the dedication you bring to this community. To celebrate our Champion and Legend tier members who continuously raise the bar, we’re dropping something special: the Arcade Vacuum Tumbler . Finished in a sleek black matte with official Google Cloud branding, built with 24-hour cold retention, and designed with a clever detachable base for your desk or your commute, it’s our way of saying thank you for everything you do. Here’s why it belongs in your rotation: Exclusive Capacity & Finish: Generous 680ml (23oz) capacity featuring a sleek, durable black powder-coated finish styled with official Google Cloud branding. Premium Materials: Constructed from high-quality, food-grade 304 stainless steel and is 100% BPA-free for safe, everyday sipping. Extended Cooling: Advanced double-wall vacuum insulation guarantees your beverages remain refreshingly ice-cold for up to 24 hours. Health & Convenience: Engineered with a leak-resistant seal and a convenient straw lid for effortless hydration on the move. Rugged Durability: Built for heavy everyday use with a tough, scratch-resistant exterior that holds up to daily travel. Adaptable Anti-Slip Base: Includes a protective rubber boot that prevents slipping and surface damage, which easily detaches when you need to slide it into a tight car cup holder. Don’t leave this sitting on the table because it is built to fuel whatever challenge you take on next See you in the cloud",
       "event_type": "swag_drop",
@@ -643,7 +643,7 @@
         }
       ],
       "first_seen_at": "2026-11-26T20:09:10Z",
-      "last_seen_at": "2026-11-29T07:18:17Z",
+      "last_seen_at": "2026-11-30T17:40:29Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     },
     {
