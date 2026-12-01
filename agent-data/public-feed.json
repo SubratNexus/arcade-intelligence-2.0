@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T05:09:36Z",
+  "generated_at": "2026-12-01T07:26:08Z",
   "knowledge_version": "08cf4a10921dec63",
   "agent": "Arcade Intelligence",
   "programme_events": [
@@ -151,7 +151,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-08T04:02:57.386Z",
-      "last_observed_at": "2026-11-29T07:18:14Z",
+      "last_observed_at": "2026-12-01T07:26:05Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/swag-drop-the-arcade-techpack/411969"
