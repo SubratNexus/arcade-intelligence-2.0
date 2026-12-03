@@ -14,7 +14,7 @@
       "evidence_score_note": "Heuristic evidence indicator, not a probability or guarantee.",
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-26T09:09:03.484Z",
-      "last_observed_at": "2026-12-02T17:58:29Z",
+      "last_observed_at": "2026-12-03T17:40:39Z",
       "source_count": 1,
       "independent_source_domains": [
         "discuss.google.dev"
@@ -71,7 +71,7 @@
       "evidence_score_note": "Heuristic evidence indicator, not a probability or guarantee.",
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-23T11:05:24.595Z",
-      "last_observed_at": "2026-11-30T15:14:05Z",
+      "last_observed_at": "2026-12-03T17:40:40Z",
       "source_count": 1,
       "independent_source_domains": [
         "discuss.google.dev"
@@ -108,7 +108,7 @@
         "Ranger",
         "Trooper"
       ],
-      "community_reply_count": 11,
+      "community_reply_count": 12,
       "community_positive_phrase_hits": 0,
       "community_negative_or_uncertain_phrase_hits": 1,
       "availability_status": "not_assessed",
@@ -245,7 +245,7 @@
       "evidence_score_note": "Heuristic evidence indicator, not a probability or guarantee.",
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-08T04:02:57.386Z",
-      "last_observed_at": "2026-12-01T07:26:05Z",
+      "last_observed_at": "2026-12-03T17:40:42Z",
       "source_count": 1,
       "independent_source_domains": [
         "discuss.google.dev"
@@ -1166,5 +1166,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-02T17:58:34Z"
+  "updated_at": "2026-12-03T17:40:45Z"
 }
