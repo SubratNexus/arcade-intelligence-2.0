@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T11:39:50Z",
+  "updated_at": "2026-12-04T14:26:46Z",
   "observations": [
     {
       "observation_id": "discourse:298441",
@@ -417,7 +417,7 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/swag-drop-the-arcade-backpack/399232",
       "published_at": "2026-09-24T03:03:56.031Z",
-      "last_activity_at": "2026-11-30T14:39:58.436Z",
+      "last_activity_at": "2026-12-04T14:00:49.185Z",
       "title": "Swag Drop: The Arcade Backpack",
       "text_excerpt": "We’ve all had that moment: you step outside after a productive day of building, feel those first surprise raindrops, and instantly glance down at your backpack thinking, “Please tell me that fabric is thicker than it looks.” When your laptop holds your work, your projects, and your best ideas, peace of mind matters. That’s why for our next swag drop, we designed a companion that’s as dependable as the infrastructure you build on: The Arcade Backpack. Available right at the Ranger Tier , here is why this thoughtfully designed pack is ready to become your favorite everyday carry: Ready for unexpected weather: Crafted from water-resistant polyester, giving you real reassurance when a sunny afternoon turns into a drizzly commute. Cushioned care for your laptop: Features two main zip compartments, including a dedicated, generously padded sleeve to keep laptops up to 15 inches safe and snug. All-day breathable comfort: Padded, ergonomic shoulder straps paired with a ventilated mesh back panel keep air flowing naturally so your commute feels effortless. Room for the Daily Grind: Sized just right for daily carry, it offers plenty of room to stash your everyday essentials, tech gear, and notebooks, alongside an exterior zippered pocket for quick, on-the-go access. Smart, understated design: Finished in a clean black-and-grey color blocked palette with subtle Google Cloud branding that transitions seamlessly from campus to the office. Each completed challenge moves you closer to the Ranger Tier. Stay curious, keep racking up badges, and we’ll celebrate the win together! See You In The Cloud.",
       "event_type": "swag_drop",
@@ -436,7 +436,7 @@
         }
       ],
       "first_seen_at": "2026-11-26T20:09:10Z",
-      "last_seen_at": "2026-11-30T15:14:03Z",
+      "last_seen_at": "2026-12-04T14:26:41Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     },
     {
@@ -711,7 +711,7 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/swag-drop-the-arcade-polo-t-shirt/417386",
       "published_at": "2026-11-26T09:09:03.484Z",
-      "last_activity_at": "2026-12-04T11:32:20.783Z",
+      "last_activity_at": "2026-12-04T13:27:40.752Z",
       "title": "Swag Drop: The Arcade Polo T-Shirt",
       "text_excerpt": "You asked for it, so we brought it back. By popular community demand, the classic Arcade Polo T-Shirt has returned to the Arcade Prize Counter. If you’ve put in the hours to reach the Arcade Trooper or Arcade Ranger tier, this one’s unlocked for you. It’s a timeless black polo featuring the Google Cloud logo—a step up from your standard tee, without sacrificing comfort. Comfortable for long sessions: Made from soft, breathable fabric that keeps you comfortable whether you’re deep into a hands-on lab, sitting through a virtual workshop, or working at your desk. Sharp, everyday style: A clean black polo works just about anywhere. Wear it to a local tech meetup, a weekend hackathon, an office day, or casual catch-ups with friends. A nod to what you’ve built: No loud graphics or over-the-top designs—just a classic, well-fitted polo that shows you’re part of the Google Skills Arcade Community. Remember, every challenge you wrap up and badge you collect right now counts toward locking down this gear! See you in the Cloud!",
       "event_type": "swag_drop",
@@ -730,7 +730,7 @@
         }
       ],
       "first_seen_at": "2026-11-26T20:09:10Z",
-      "last_seen_at": "2026-12-04T11:39:47Z",
+      "last_seen_at": "2026-12-04T14:26:43Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     }
   ]

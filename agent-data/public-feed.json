@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T12:48:38Z",
+  "generated_at": "2026-12-04T14:26:46Z",
   "knowledge_version": "439b1f49bb0508c4",
   "agent": "Arcade Intelligence",
   "programme_events": [
@@ -12,7 +12,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-26T09:09:03.484Z",
-      "last_observed_at": "2026-12-04T11:39:47Z",
+      "last_observed_at": "2026-12-04T14:26:43Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/swag-drop-the-arcade-polo-t-shirt/417386"
@@ -642,7 +642,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2025-12-19T17:58:14.745Z",
-      "last_observed_at": "2026-11-30T15:14:03Z",
+      "last_observed_at": "2026-12-04T14:26:41Z",
       "source_count": 2,
       "source_urls": [
         "https://discuss.google.dev/t/swag-drop-the-arcade-legend-backpack/298441",
