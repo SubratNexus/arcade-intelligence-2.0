@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T14:26:46Z",
+  "updated_at": "2026-12-04T17:38:09Z",
   "observations": [
     {
       "observation_id": "discourse:298441",
@@ -682,14 +682,14 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/arcade-build-a-thon-deploy-your-ai-agent/416349",
       "published_at": "2026-11-23T11:05:24.595Z",
-      "last_activity_at": "2026-12-03T16:45:36.055Z",
+      "last_activity_at": "2026-12-04T17:20:35.715Z",
       "title": "Arcade Build-a-thon: Deploy Your AI Agent",
       "text_excerpt": "We are getting really close to the end of the Google Skills Arcade 2026 season, and honestly, it’s the best time to make one final push so you can finish the year on a massive high. With how fast AI is moving right now, it is super easy to get stuck just reading articles or watching tutorials without actually making anything. If you’ve been wanting to finally move past the theory and build something real with your own hands, the new Arcade Build-a-thon: Deploy Your AI Agent is live—and it is genuinely worth your time. IMG_2653 512×382 331 KB If you were part of the Arcade Facilitator Program 2026 and tackled the Bonus Milestone , you already know how satisfying it feels to get your own AI agent up and running. Whether you loved that milestone and want to keep building, or you missed out back then and want your shot at it now, this Build-a-thon is the best way to jump in. Instead of just clicking through standard quizzes, this course actually walks you through the process of building, configuring, and deploying your very own working AI agent from the ground up. You get to see how the pieces fit together in a real cloud environment and walk away with a project you actually built yourself. Why you don’t want to sleep on this before the 2026 season wraps up: 7 Points on the Table (6 + 1): Get 6 Arcade Points for building and deploying your agent, plus 1 easy bonus point just for sharing your creation on social media with #GoogleCloud #GEAR #ArcadeBuildathon . Boost Your Tier: If you are sitting at the Ranger, Trooper, or Champion tier, those 7 points are a solid boost to help you jump up a tier before the clock runs out on the season. Lock In Your Spot: If you’re already at the Legend tier, this is your chance to comfortably pad your lead at the top before the final cutoff. We’ve all put in a lot of work this season, so don’t leave those 7 Arcade Points sitting there right at the end. Hop on over to the Google Skills Arcade page to check out all the details and get started—and once your agent is up and running, definitely share it so we can see what you built! See you in the Cloud! Please note: The Arcade Games for November will end on November 24, 2026.",
       "event_type": "bonus_event",
       "publisher_authority": "google_staff_group",
       "is_google_staff_author": true,
       "author_verification_method": "discourse_google_staff_group",
-      "reply_count": 12,
+      "reply_count": 13,
       "discussion_signals": {
         "positive_report_phrase_hits": 0,
         "negative_or_uncertain_phrase_hits": 1
@@ -701,7 +701,7 @@
         }
       ],
       "first_seen_at": "2026-11-26T20:09:10Z",
-      "last_seen_at": "2026-12-03T17:40:40Z",
+      "last_seen_at": "2026-12-04T17:38:05Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     },
     {

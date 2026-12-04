@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T16:39:46Z",
+  "generated_at": "2026-12-04T17:38:09Z",
   "knowledge_version": "439b1f49bb0508c4",
   "agent": "Arcade Intelligence",
   "programme_events": [
@@ -46,7 +46,7 @@
       "evidence_score": 0.92,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-23T11:05:24.595Z",
-      "last_observed_at": "2026-12-03T17:40:40Z",
+      "last_observed_at": "2026-12-04T17:38:05Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/arcade-build-a-thon-deploy-your-ai-agent/416349"
