@@ -1,13 +1,13 @@
 {
-  "started_at": "2026-12-08T08:46:34Z",
-  "finished_at": "2026-12-08T08:47:20Z",
+  "started_at": "2026-12-09T09:35:41Z",
+  "finished_at": "2026-12-09T09:36:40Z",
   "status": "ok",
   "stats": {
     "pages_crawled": 15,
     "pages_with_badge_signals": 6,
     "images_discovered": 15,
     "images_selected": 15,
-    "new_images_analyzed": 3,
+    "new_images_analyzed": 1,
     "verified_skill_badges": 1,
     "verified_game_badges": 0,
     "verified_completion_badges": 0,
