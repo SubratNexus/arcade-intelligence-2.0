@@ -1,9 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T09:41:51Z",
-  "knowledge_version": "8b8a9b9418949c86",
+  "generated_at": "2026-12-10T10:51:35Z",
+  "knowledge_version": "2bfe6c9bfdfa91e0",
   "agent": "Arcade Intelligence",
   "programme_events": [
+    {
+      "event_id": "94b9fa9bdf2d1e103e99",
+      "event_type": "swag_drop",
+      "title": "Swag Drop: The Arcade Smart GaN Charger",
+      "verification_status": "officially_announced",
+      "evidence_score": 0.95,
+      "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
+      "published_at": "2026-12-10T10:49:33.246Z",
+      "last_observed_at": "2026-12-10T10:51:29Z",
+      "source_count": 1,
+      "source_urls": [
+        "https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866"
+      ],
+      "sources": [
+        {
+          "source_type": "google_cloud_community",
+          "source_name": "Google Cloud Community — News & Announcements",
+          "source_domain": "discuss.google.dev",
+          "source_url": "https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866",
+          "published_at": "2026-12-10T10:49:33.246Z",
+          "publisher_authority": "google_staff_group",
+          "is_google_staff_author": true,
+          "author_verification_method": "discourse_google_staff_group"
+        }
+      ],
+      "explicit_point_mentions": [],
+      "tier_mentions": [
+        "Legend"
+      ],
+      "human_review_required": true,
+      "notification_approved": false,
+      "review_decision": "pending"
+    },
     {
       "event_id": "8fd51f60e5552eff9c83",
       "event_type": "swag_drop",
@@ -117,7 +150,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-13T18:11:36.414Z",
-      "last_observed_at": "2026-12-10T08:54:15Z",
+      "last_observed_at": "2026-12-10T10:51:31Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/swag-drop-the-arcade-vacuum-tumbler/413540"
@@ -1543,5 +1576,17 @@
     "unresolved_candidates": 77
   },
   "notice": "Read-only public information. Badge catalogue labels are based on explicit visible page/image evidence. A catalogue entry does not prove current availability, eligibility or a point award. No point values are inferred. Programme announcements still require the existing source and review gates.",
-  "change_history": []
+  "change_history": [
+    {
+      "entity_type": "programme_event",
+      "entity_id": "programme_event:94b9fa9bdf2d1e103e99",
+      "change_type": "added",
+      "title": "Swag Drop: The Arcade Smart GaN Charger",
+      "source_url": "https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866",
+      "verification_status": "officially_announced",
+      "previous_digest": null,
+      "current_digest": "32633136eab01da12e2ce414d20d636cc10a51e723e88821434f0e3f3a511bec",
+      "detected_at": "2026-12-10T10:51:35Z"
+    }
+  ]
 }

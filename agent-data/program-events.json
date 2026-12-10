@@ -2,9 +2,65 @@
   "schema_version": 1,
   "agent": "Arcade Intelligence",
   "watcher_version": "1.3.2",
-  "event_count": 18,
+  "event_count": 19,
   "verification_policy": "Only a Google Cloud Community first post whose public author metadata contains the exact google_staff group marker can be labelled officially_announced. Forum staff/admin/moderator flags, community replies and creator videos do not independently establish official status. Notifications require an operator decision in review-decisions.json bound to the current approval fingerprint and source URL.",
   "events": [
+    {
+      "event_id": "94b9fa9bdf2d1e103e99",
+      "event_type": "swag_drop",
+      "title": "Swag Drop: The Arcade Smart GaN Charger",
+      "verification_status": "officially_announced",
+      "evidence_score": 0.95,
+      "evidence_score_note": "Heuristic evidence indicator, not a probability or guarantee.",
+      "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
+      "published_at": "2026-12-10T10:49:33.246Z",
+      "last_observed_at": "2026-12-10T10:51:29Z",
+      "source_count": 1,
+      "independent_source_domains": [
+        "discuss.google.dev"
+      ],
+      "sources": [
+        {
+          "source_type": "google_cloud_community",
+          "source_name": "Google Cloud Community — News & Announcements",
+          "source_domain": "discuss.google.dev",
+          "source_url": "https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866",
+          "published_at": "2026-12-10T10:49:33.246Z",
+          "publisher_authority": "google_staff_group",
+          "is_google_staff_author": true,
+          "author_verification_method": "discourse_google_staff_group"
+        }
+      ],
+      "source_urls": [
+        "https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866"
+      ],
+      "image_references": [
+        {
+          "url": "https://d2yds90mtvelsl.cloudfront.net/original/4X/e/7/f/e7f092b1233f9f9c05ab08ef9dbda97778cfc413.gif",
+          "alt": "Topic preview image"
+        }
+      ],
+      "explicit_point_mentions": [],
+      "tier_mentions": [
+        "Legend"
+      ],
+      "community_reply_count": 0,
+      "community_positive_phrase_hits": 0,
+      "community_negative_or_uncertain_phrase_hits": 0,
+      "availability_status": "not_assessed",
+      "human_review_required": true,
+      "notification_approved": false,
+      "review_decision": "pending",
+      "reviewed_at": null,
+      "reviewed_source_url": null,
+      "approval_fingerprint": "71ab26c42d08fc2539a70b1b2c617e10b40d78bd627a5e1c18f26bc7f425054c",
+      "observation_ids": [
+        "discourse:421866"
+      ],
+      "content_fingerprints": [
+        "2943f14b1c05e642b5a0fb9dfd4f42c8d4db818143937afba8224b8d528def66"
+      ]
+    },
     {
       "event_id": "8fd51f60e5552eff9c83",
       "event_type": "swag_drop",
@@ -188,7 +244,7 @@
       "evidence_score_note": "Heuristic evidence indicator, not a probability or guarantee.",
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-13T18:11:36.414Z",
-      "last_observed_at": "2026-12-10T08:54:15Z",
+      "last_observed_at": "2026-12-10T10:51:31Z",
       "source_count": 1,
       "independent_source_domains": [
         "discuss.google.dev"
@@ -1166,5 +1222,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-10T08:54:18Z"
+  "updated_at": "2026-12-10T10:51:35Z"
 }
