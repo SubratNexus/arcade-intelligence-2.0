@@ -14,7 +14,7 @@
       "evidence_score_note": "Heuristic evidence indicator, not a probability or guarantee.",
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-12-10T10:49:33.246Z",
-      "last_observed_at": "2026-12-10T12:41:13Z",
+      "last_observed_at": "2026-12-10T14:40:41Z",
       "source_count": 1,
       "independent_source_domains": [
         "discuss.google.dev"
@@ -44,7 +44,7 @@
       "tier_mentions": [
         "Legend"
       ],
-      "community_reply_count": 6,
+      "community_reply_count": 18,
       "community_positive_phrase_hits": 0,
       "community_negative_or_uncertain_phrase_hits": 0,
       "availability_status": "not_assessed",
@@ -1222,5 +1222,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-10T12:41:16Z"
+  "updated_at": "2026-12-10T14:40:45Z"
 }

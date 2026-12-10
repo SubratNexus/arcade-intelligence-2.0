@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T12:41:16Z",
+  "updated_at": "2026-12-10T14:40:44Z",
   "observations": [
     {
       "observation_id": "discourse:298441",
@@ -740,14 +740,14 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866",
       "published_at": "2026-12-10T10:49:33.246Z",
-      "last_activity_at": "2026-12-10T12:41:10.748Z",
+      "last_activity_at": "2026-12-10T14:34:33.058Z",
       "title": "Swag Drop: The Arcade Smart GaN Charger",
       "text_excerpt": "A charger with a screen? Yes—and once you see your real-time wattage and temperature live on the brick, it’s hard to go back. Meet The Arcade Smart GaN Charger , an Arcade Legend Tier exclusive built to deliver 45W of smart, cool-running power to everything in your bag. Powered by advanced Gallium Nitride (GaN) technology for a smaller footprint and cooler operation, this pocket-sized adapter doesn’t just top up your tech—it keeps you informed at a single touch. Here’s why it belongs in your daily carry: Powerful 45W USB-C Output: Delivers up to 45W of high-speed charging via its universal USB-C port, powering compatible smartphones, tablets, and even select laptops with uncompromised efficiency. Interactive TFT Status Display: Monitor your charge at a glance with multiple switchable screen faces showing real-time wattage draw and live charger temperature, customizable with a single touch. Smart Multi-Protocol Support: Supports PD, PPS, and AVS charging protocols to communicate with your connected device in real time, fine-tuning power output to reduce heat buildup and maximize efficiency. Intelligent Temperature Control & iPhone Optimization: Actively enables cooldown cycles to protect long-term battery health, alongside built-in intelligence that recognizes and matches charging curves across iPhone models. Comprehensive Device Protection: Multi-layered safeguards against overcharge, overvoltage, and overcurrent keep your electronics protected so you can plug in worry-free. Every challenge completed and badge earned brings you one step closer to the summit. Keep stacking those Arcade Points, claim your spot in the Arcade Legend Tier , and unlock the gear built to power whatever you build next! See You In The Cloud. Note: The images provided are just for reference. The actual product might differ in shape, size, design, color, and/or branding. Google is not affiliated with this product’s manufacturing or distribution. The product only includes a charging brick (with EU charging pins) in the package and does not include any charging cables.",
       "event_type": "swag_drop",
       "publisher_authority": "google_staff_group",
       "is_google_staff_author": true,
       "author_verification_method": "discourse_google_staff_group",
-      "reply_count": 6,
+      "reply_count": 18,
       "discussion_signals": {
         "positive_report_phrase_hits": 0,
         "negative_or_uncertain_phrase_hits": 0
@@ -759,7 +759,7 @@
         }
       ],
       "first_seen_at": "2026-12-10T10:51:26Z",
-      "last_seen_at": "2026-12-10T12:41:13Z",
+      "last_seen_at": "2026-12-10T14:40:41Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     }
   ]
