@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T08:54:18Z",
+  "generated_at": "2026-12-10T09:41:51Z",
   "items": [
     {
       "item_id": "e1d836e1fe6b74ea56fcc9b0",
@@ -1254,6 +1254,32 @@
       "digest": "e36c6f275a29ee342cb74a80bc34152d5aa5c14416f2b6e70e1d45e52b009dd5",
       "status": "pending",
       "detected_at": "2026-11-27T17:16:56Z",
+      "reviewed_at": null,
+      "review_decision": null,
+      "review_note": null,
+      "warning": "Unresolved discovery candidate: inspect the source and classification carefully."
+    },
+    {
+      "item_id": "4b64cd70c7a1c92f22c55d01",
+      "entity_type": "unresolved_candidate",
+      "entity_id": "unresolved_candidate:b10bc014fc947ea5bb77c574",
+      "change_type": "add",
+      "title": "Google Skills",
+      "source_url": "https://www.skills.google",
+      "record": {
+        "title": "Google Skills",
+        "category": "unknown",
+        "confidence": 0.0,
+        "evidence": "No reliable category label found",
+        "source_url": "https://www.skills.google",
+        "badge_url": "https://www.skills.google",
+        "image_url": "https://cdn.qwiklabs.com/assets/superG-64a6de5b41c3bc42da1c699bf0cf0fe6e9adbd38.svg",
+        "review_status": "pending_review",
+        "last_seen": "2026-12-10T09:41:04Z"
+      },
+      "digest": "9a81f26a1b59a50d8f7c46ae2a81db3c82058dc4b33a30e037418c20ce953ceb",
+      "status": "pending",
+      "detected_at": "2026-12-10T09:41:51Z",
       "reviewed_at": null,
       "review_decision": null,
       "review_note": null,
