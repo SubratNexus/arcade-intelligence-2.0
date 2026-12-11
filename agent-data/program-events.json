@@ -2,9 +2,129 @@
   "schema_version": 1,
   "agent": "Arcade Intelligence",
   "watcher_version": "1.3.2",
-  "event_count": 19,
+  "event_count": 21,
   "verification_policy": "Only a Google Cloud Community first post whose public author metadata contains the exact google_staff group marker can be labelled officially_announced. Forum staff/admin/moderator flags, community replies and creator videos do not independently establish official status. Notifications require an operator decision in review-decisions.json bound to the current approval fingerprint and source URL.",
   "events": [
+    {
+      "event_id": "5ac934f027bad2229681",
+      "event_type": "bonus_event",
+      "title": "The Arcade Build-a-thon Giveaway",
+      "verification_status": "officially_announced",
+      "evidence_score": 0.95,
+      "evidence_score_note": "Heuristic evidence indicator, not a probability or guarantee.",
+      "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
+      "published_at": "2026-12-11T16:24:59.108Z",
+      "last_observed_at": "2026-12-11T16:38:46Z",
+      "source_count": 1,
+      "independent_source_domains": [
+        "discuss.google.dev"
+      ],
+      "sources": [
+        {
+          "source_type": "google_cloud_community",
+          "source_name": "Google Cloud Community — News & Announcements",
+          "source_domain": "discuss.google.dev",
+          "source_url": "https://discuss.google.dev/t/the-arcade-build-a-thon-giveaway/422341",
+          "published_at": "2026-12-11T16:24:59.108Z",
+          "publisher_authority": "google_staff_group",
+          "is_google_staff_author": true,
+          "author_verification_method": "discourse_google_staff_group"
+        }
+      ],
+      "source_urls": [
+        "https://discuss.google.dev/t/the-arcade-build-a-thon-giveaway/422341"
+      ],
+      "image_references": [
+        {
+          "url": "https://d2yds90mtvelsl.cloudfront.net/optimized/4X/5/5/b/55b57f59dc1afdb081de1b3f2e9dc1ed0e8080a3_2_1024x576.gif",
+          "alt": "Topic preview image"
+        },
+        {
+          "url": "https://d2yds90mtvelsl.cloudfront.net/original/4X/5/5/b/55b57f59dc1afdb081de1b3f2e9dc1ed0e8080a3.gif",
+          "alt": "Arcade Buildathon Nudge"
+        }
+      ],
+      "explicit_point_mentions": [
+        "55 points",
+        "49 Arcade Points",
+        "74 Arcade Points",
+        "1 Arcade Points"
+      ],
+      "tier_mentions": [
+        "Champion",
+        "Legend",
+        "Ranger",
+        "Trooper"
+      ],
+      "community_reply_count": 1,
+      "community_positive_phrase_hits": 0,
+      "community_negative_or_uncertain_phrase_hits": 0,
+      "availability_status": "not_assessed",
+      "human_review_required": true,
+      "notification_approved": false,
+      "review_decision": "pending",
+      "reviewed_at": null,
+      "reviewed_source_url": null,
+      "approval_fingerprint": "98c49176294b226c7011dadeb721419f6dacd797c6e3bb561be97174f939f9f6",
+      "observation_ids": [
+        "discourse:422341"
+      ],
+      "content_fingerprints": [
+        "9fb4c8f75196da65fd10ebb56f1d29cb22d18b45db550439ecf64a499b51d1a0"
+      ]
+    },
+    {
+      "event_id": "83c0eb7729c4dcbc68fe",
+      "event_type": "bonus_event",
+      "title": "The Arcade Build-a-thon FAQs",
+      "verification_status": "officially_announced",
+      "evidence_score": 0.95,
+      "evidence_score_note": "Heuristic evidence indicator, not a probability or guarantee.",
+      "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
+      "published_at": "2026-12-11T16:23:01.233Z",
+      "last_observed_at": "2026-12-11T16:38:48Z",
+      "source_count": 1,
+      "independent_source_domains": [
+        "discuss.google.dev"
+      ],
+      "sources": [
+        {
+          "source_type": "google_cloud_community",
+          "source_name": "Google Cloud Community — News & Announcements",
+          "source_domain": "discuss.google.dev",
+          "source_url": "https://discuss.google.dev/t/the-arcade-build-a-thon-faqs/422340",
+          "published_at": "2026-12-11T16:23:01.233Z",
+          "publisher_authority": "google_staff_group",
+          "is_google_staff_author": true,
+          "author_verification_method": "discourse_google_staff_group"
+        }
+      ],
+      "source_urls": [
+        "https://discuss.google.dev/t/the-arcade-build-a-thon-faqs/422340"
+      ],
+      "image_references": [],
+      "explicit_point_mentions": [
+        "1 bonus point",
+        "6 points"
+      ],
+      "tier_mentions": [],
+      "community_reply_count": 0,
+      "community_positive_phrase_hits": 0,
+      "community_negative_or_uncertain_phrase_hits": 0,
+      "availability_status": "not_assessed",
+      "human_review_required": true,
+      "notification_approved": false,
+      "review_decision": "pending",
+      "reviewed_at": null,
+      "reviewed_source_url": null,
+      "approval_fingerprint": "914c0d407c901f0c9ea609c21cc7f3f3ce0f530221f0ffc06aa08dc585220360",
+      "observation_ids": [
+        "discourse:422340"
+      ],
+      "content_fingerprints": [
+        "626e2bd3fdfdb7d2fd45e92ef9eaaa3f2d7e14ddc39f56928a1781b78d2e1869"
+      ]
+    },
     {
       "event_id": "94b9fa9bdf2d1e103e99",
       "event_type": "swag_drop",
@@ -14,7 +134,7 @@
       "evidence_score_note": "Heuristic evidence indicator, not a probability or guarantee.",
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-12-10T10:49:33.246Z",
-      "last_observed_at": "2026-12-11T14:54:20Z",
+      "last_observed_at": "2026-12-11T16:38:49Z",
       "source_count": 1,
       "independent_source_domains": [
         "discuss.google.dev"
@@ -1222,5 +1342,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-11T14:54:23Z"
+  "updated_at": "2026-12-11T16:38:53Z"
 }
