@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T13:00:27Z",
+  "generated_at": "2026-12-11T14:54:23Z",
   "knowledge_version": "ca4f1d9eed7ae845",
   "agent": "Arcade Intelligence",
   "programme_events": [
@@ -12,7 +12,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-12-10T10:49:33.246Z",
-      "last_observed_at": "2026-12-11T09:56:04Z",
+      "last_observed_at": "2026-12-11T14:54:20Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866"
