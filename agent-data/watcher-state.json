@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T19:29:30Z",
+  "updated_at": "2026-12-11T22:14:16Z",
   "topics": {
     "416349": {
       "last_activity_at": "2026-12-04T17:20:35.715Z",
@@ -111,7 +111,7 @@
       "first_seen_at": "2026-12-10T10:51:26Z"
     },
     "422341": {
-      "last_activity_at": "2026-12-11T18:30:17.655Z",
+      "last_activity_at": "2026-12-11T22:11:45.333Z",
       "first_seen_at": "2026-12-11T16:38:43Z"
     },
     "422340": {
@@ -121,11 +121,11 @@
   },
   "youtube_channels": {
     "google-cloud-tech": {
-      "last_success_at": "2026-12-11T20:50:49Z",
+      "last_success_at": "2026-12-11T22:14:16Z",
       "feed_method": "public_atom"
     },
     "google-cloud": {
-      "last_success_at": "2026-12-11T20:50:49Z",
+      "last_success_at": "2026-12-11T22:14:16Z",
       "feed_method": "public_atom"
     }
   }
