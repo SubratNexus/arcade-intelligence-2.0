@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T06:59:34Z",
+  "updated_at": "2026-12-12T08:52:11Z",
   "observations": [
     {
       "observation_id": "discourse:298441",
@@ -793,14 +793,14 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/the-arcade-build-a-thon-giveaway/422341",
       "published_at": "2026-12-11T16:24:59.108Z",
-      "last_activity_at": "2026-12-12T06:54:55.211Z",
+      "last_activity_at": "2026-12-12T07:34:46.278Z",
       "title": "The Arcade Build-a-thon Giveaway",
       "text_excerpt": "The Google Skills Arcade 2026 season is almost over. If you’re staring at your profile right now, counting every single point and wondering if you’ll actually qualify for swags in time, take a breath. We want you guys to finish this season on a high, so we’re giving you a much simpler way to cross that finish line. Say hello to the Arcade Build-a-thon Giveaway . Instead of stressing over the points gap, all you need to do now is complete and verify the Arcade Build-a-thon: Deploy Your AI Agent course, and we’ll give you an automatic one-tier bump on your Arcade swag tier. Here is how it works. Eligibility is based strictly on the Arcade Points you already have before your Build-a-thon points are added (Please Note: if you only reach 18 or 55 points after adding the Build-a-thon points, you won’t be eligible for the Giveaway—you must already be at those point thresholds before completing the agent): Jumping to Trooper Tier (50-point tier): Sitting between 18 and 49 Arcade Points right now? Complete and verify the Build-a-thon, and you’re straight into Trooper Tier. Jumping to Ranger Tier (75-point tier): Already a Trooper with 55 to 74 Arcade Points? Complete and verify the Build-a-thon, and we’ll move you right up to Ranger Tier. Sitting just a few points below the cutoff? Don’t worry—you can still get in on this. Knock out the December games or Skill Badges first to push yourself past the 18-point or 55-point mark, and then complete and verify your Build-a-thon. Already built and verified your agent? If you got ahead of the curve and completed and verified the course between November 23 and December 10—and your points fall into either range above—you’re already sorted. You don’t need to resubmit anything; your tier upgrade will happen automatically. What if you’re already in Ranger, Champion, or Legend Tier? As of now, this tier upgrade giveaway is strictly for No Tier and Trooper Tier learners. If you’re already sitting at Ranger (75–94), Champion (95–119), or Legend (120+), you won’t get a tier jump from this, though you’ll still pick up the usual 6+1 Arcade Points when you finish the Build-a-thon. Go check your points tally, grab the December games and Skill Badges you need to hit the mark, build your skills, and get your AI agent deployed and verified to bump up your Arcade Prize tier! If you face any questions or troubles when building your agent, check out the FAQs here . See you in the Cloud!",
       "event_type": "bonus_event",
       "publisher_authority": "google_staff_group",
       "is_google_staff_author": true,
       "author_verification_method": "discourse_google_staff_group",
-      "reply_count": 8,
+      "reply_count": 10,
       "discussion_signals": {
         "positive_report_phrase_hits": 0,
         "negative_or_uncertain_phrase_hits": 0
@@ -816,7 +816,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T16:38:43Z",
-      "last_seen_at": "2026-12-12T06:59:31Z",
+      "last_seen_at": "2026-12-12T08:52:08Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     }
   ]
