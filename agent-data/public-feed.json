@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T02:28:58Z",
+  "generated_at": "2026-12-12T04:09:13Z",
   "knowledge_version": "ccc6a80451c99cab",
   "agent": "Arcade Intelligence",
   "programme_events": [
@@ -12,7 +12,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-12-11T16:24:59.108Z",
-      "last_observed_at": "2026-12-11T22:14:13Z",
+      "last_observed_at": "2026-12-12T04:09:10Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/the-arcade-build-a-thon-giveaway/422341"
@@ -53,7 +53,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-12-11T16:23:01.233Z",
-      "last_observed_at": "2026-12-11T16:38:48Z",
+      "last_observed_at": "2026-12-12T04:09:08Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/the-arcade-build-a-thon-faqs/422340"
@@ -87,7 +87,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-12-10T10:49:33.246Z",
-      "last_observed_at": "2026-12-11T19:29:25Z",
+      "last_observed_at": "2026-12-12T04:09:07Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866"

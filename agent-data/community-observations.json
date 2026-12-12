@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T22:14:16Z",
+  "updated_at": "2026-12-12T04:09:13Z",
   "observations": [
     {
       "observation_id": "discourse:298441",
@@ -740,7 +740,7 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866",
       "published_at": "2026-12-10T10:49:33.246Z",
-      "last_activity_at": "2026-12-11T19:07:21.876Z",
+      "last_activity_at": "2026-12-12T02:57:54.728Z",
       "title": "Swag Drop: The Arcade Smart GaN Charger",
       "text_excerpt": "A charger with a screen? Yes—and once you see your real-time wattage and temperature live on the brick, it’s hard to go back. Meet The Arcade Smart GaN Charger , an Arcade Legend Tier exclusive built to deliver 45W of smart, cool-running power to everything in your bag. Powered by advanced Gallium Nitride (GaN) technology for a smaller footprint and cooler operation, this pocket-sized adapter doesn’t just top up your tech—it keeps you informed at a single touch. Here’s why it belongs in your daily carry: Powerful 45W USB-C Output: Delivers up to 45W of high-speed charging via its universal USB-C port, powering compatible smartphones, tablets, and even select laptops with uncompromised efficiency. Interactive TFT Status Display: Monitor your charge at a glance with multiple switchable screen faces showing real-time wattage draw and live charger temperature, customizable with a single touch. Smart Multi-Protocol Support: Supports PD, PPS, and AVS charging protocols to communicate with your connected device in real time, fine-tuning power output to reduce heat buildup and maximize efficiency. Intelligent Temperature Control & iPhone Optimization: Actively enables cooldown cycles to protect long-term battery health, alongside built-in intelligence that recognizes and matches charging curves across iPhone models. Comprehensive Device Protection: Multi-layered safeguards against overcharge, overvoltage, and overcurrent keep your electronics protected so you can plug in worry-free. Every challenge completed and badge earned brings you one step closer to the summit. Keep stacking those Arcade Points, claim your spot in the Arcade Legend Tier , and unlock the gear built to power whatever you build next! See You In The Cloud. Note: The images provided are just for reference. The actual product might differ in shape, size, design, color, and/or branding. Google is not affiliated with this product’s manufacturing or distribution. The product only includes a charging brick (with EU charging pins) in the package and does not include any charging cables.",
       "event_type": "swag_drop",
@@ -759,7 +759,7 @@
         }
       ],
       "first_seen_at": "2026-12-10T10:51:26Z",
-      "last_seen_at": "2026-12-11T19:29:25Z",
+      "last_seen_at": "2026-12-12T04:09:07Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     },
     {
@@ -769,21 +769,21 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/the-arcade-build-a-thon-faqs/422340",
       "published_at": "2026-12-11T16:23:01.233Z",
-      "last_activity_at": "2026-12-11T16:23:01.233Z",
+      "last_activity_at": "2026-12-12T02:49:30.217Z",
       "title": "The Arcade Build-a-thon FAQs",
       "text_excerpt": "A lot of people have already jumped into building their AI agents with the Arcade Build-a-thon and sharing questions along the way, so we put together everything you need to know to get through the event smoothly and avoid the common snags: Accounts, credits, and project limits Got a CRED-102 error? We recommend using the same email for Arcade and Google Cloud, but if your main account gives you a CRED-102 error, you can use a different personal email to claim the $5 credits and deploy your project. It won’t affect your eligibility. Just make sure both emails have a public Google Developer Program profile with the GEAR and Arcade - GEAR badges. On the verification form, put your Arcade-subscribed email (where you want the points) in the Arcade field, and your project owner email in the GCP field. Getting a “reached the project limit” error? Even if you haven’t created any projects, this happens sometimes. The fastest fix is to use another personal Gmail account that can create projects normally (just make sure it also has a public profile with both badges) and claim a fresh $5 credit window when you’re ready to finish in one go. If you want to stay on the same account, click Request Increase inside the error message to ask for 1 extra project slot. Quota reviews take up to 2 business days, so wait for approval before claiming your 8 to 10 hour credit window. Stuck on a 504: Timeout error? This happens when traffic is high. Refreshing or clearing your browser cache and cookies usually fixes it. A good habit before claiming credits is to open every course module and the Step 7 verification form in separate tabs first (the form is static, so you don’t need to refresh it). Only claim your credits once all the pages load properly. Timing, re-attempts, and the dashboard Submit within 10 hours: Once you claim your credits, you have 10 hours to follow the steps and submit the verification form. Do not close your billing account or delete your project before you get your verification email. We cannot do manual reviews if your project or billing account goes offline before automated checks finish, and support leads cannot issue fresh credit links. If your trial expired before you could submit: Wait for the next day’s credit cycle to open, claim fresh credits, and redeploy a new active agent. Make sure to record a fresh demo video of your new deployment and submit a fresh form so everything matches. Blue arrow instead of a green checkmark: If the “Claim your Google Cloud credits” module still shows a blue arrow on your dashboard after you’re done, don’t worry about it. The course page is read-only and doesn’t track activity. You don’t need green checkmarks; only your deployment and verification form count. Billing and charges Will you be charged after the $5 credits expire? No. The temporary event billing account expires on its own and stops all resources automatically. You will only be charged if you manually go into Manage Billing Accounts in the Google Cloud Console and attach your Build-a-thon project to your personal billing account. Closing the account and UPI AutoPay: It’s best to leave the temporary billing account alone and let it expire on its own (though once you get your confirmation email, you can close it and delete the project if you want). If you have an active UPI AutoPay mandate on a separate, closed personal billing account, revoking it won’t affect your Build-a-thon billing account. Still, it’s safest to wait until you get your verification email before changing any billing settings. Fixing mistakes on the verification form Made a typo? Just submit the form again with the right details. The system automatically uses your latest submission for any checks that haven’t been completed yet. You don’t need to reach out to support. Submitted a private Google Drive link instead of your social post? The 6 base points are checked separately from the 1 bonus point, so your 6 points are safe once your agent is verified. To get the bonus point, just resubmit the form with the exact same details and replace the link with your public social post URL. Put in the wrong email address? We can’t edit emails on an existing submission (to prevent points spoofing), so you’ll need to do a fresh submission: To change your Arcade email: Redo the course using a brand-new Google Cloud email (one you haven’t submitted before) and submit a fresh form with your correct Arcade email and the new GCP details. To change your Google Cloud email: Keep your same Arcade email, deploy your agent under the new Google Cloud email, and resubmit the form with the new GCP email and project details. As long as your previous agent wasn’t already verified, it will update automatically. Head over to the Google Skills Arcade page to get started, and make sure everything is wrapped up before the season ends and use this giveaway to bump up your tier. Once your agent is live, share it with #GoogleCloud , #GEAR , and #ArcadeBuildathon so the entire c",
       "event_type": "bonus_event",
       "publisher_authority": "google_staff_group",
       "is_google_staff_author": true,
       "author_verification_method": "discourse_google_staff_group",
-      "reply_count": 0,
+      "reply_count": 1,
       "discussion_signals": {
         "positive_report_phrase_hits": 0,
         "negative_or_uncertain_phrase_hits": 0
       },
       "image_references": [],
       "first_seen_at": "2026-12-11T16:38:43Z",
-      "last_seen_at": "2026-12-11T16:38:48Z",
+      "last_seen_at": "2026-12-12T04:09:08Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     },
     {
@@ -793,14 +793,14 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/the-arcade-build-a-thon-giveaway/422341",
       "published_at": "2026-12-11T16:24:59.108Z",
-      "last_activity_at": "2026-12-11T22:11:45.333Z",
+      "last_activity_at": "2026-12-12T02:36:58.034Z",
       "title": "The Arcade Build-a-thon Giveaway",
       "text_excerpt": "The Google Skills Arcade 2026 season is almost over. If you’re staring at your profile right now, counting every single point and wondering if you’ll actually qualify for swags in time, take a breath. We want you guys to finish this season on a high, so we’re giving you a much simpler way to cross that finish line. Say hello to the Arcade Build-a-thon Giveaway . Instead of stressing over the points gap, all you need to do now is complete and verify the Arcade Build-a-thon: Deploy Your AI Agent course, and we’ll give you an automatic one-tier bump on your Arcade swag tier. Here is how it works. Eligibility is based strictly on the Arcade Points you already have before your Build-a-thon points are added (Please Note: if you only reach 18 or 55 points after adding the Build-a-thon points, you won’t be eligible for the Giveaway—you must already be at those point thresholds before completing the agent): Jumping to Trooper Tier (50-point tier): Sitting between 18 and 49 Arcade Points right now? Complete and verify the Build-a-thon, and you’re straight into Trooper Tier. Jumping to Ranger Tier (75-point tier): Already a Trooper with 55 to 74 Arcade Points? Complete and verify the Build-a-thon, and we’ll move you right up to Ranger Tier. Sitting just a few points below the cutoff? Don’t worry—you can still get in on this. Knock out the December games or Skill Badges first to push yourself past the 18-point or 55-point mark, and then complete and verify your Build-a-thon. Already built and verified your agent? If you got ahead of the curve and completed and verified the course between November 23 and December 10—and your points fall into either range above—you’re already sorted. You don’t need to resubmit anything; your tier upgrade will happen automatically. What if you’re already in Ranger, Champion, or Legend Tier? As of now, this tier upgrade giveaway is strictly for No Tier and Trooper Tier learners. If you’re already sitting at Ranger (75–94), Champion (95–119), or Legend (120+), you won’t get a tier jump from this, though you’ll still pick up the usual 6+1 Arcade Points when you finish the Build-a-thon. Go check your points tally, grab the December games and Skill Badges you need to hit the mark, build your skills, and get your AI agent deployed and verified to bump up your Arcade Prize tier! If you face any questions or troubles when building your agent, check out the FAQs here . See you in the Cloud!",
       "event_type": "bonus_event",
       "publisher_authority": "google_staff_group",
       "is_google_staff_author": true,
       "author_verification_method": "discourse_google_staff_group",
-      "reply_count": 5,
+      "reply_count": 7,
       "discussion_signals": {
         "positive_report_phrase_hits": 0,
         "negative_or_uncertain_phrase_hits": 0
@@ -816,7 +816,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T16:38:43Z",
-      "last_seen_at": "2026-12-11T22:14:13Z",
+      "last_seen_at": "2026-12-12T04:09:10Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     }
   ]
