@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T13:20:06Z",
+  "generated_at": "2026-12-14T15:35:32Z",
   "knowledge_version": "5b3c9480df1244ac",
   "agent": "Arcade Intelligence",
   "programme_events": [
@@ -12,7 +12,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-12-11T16:24:59.108Z",
-      "last_observed_at": "2026-12-14T13:20:02Z",
+      "last_observed_at": "2026-12-14T15:35:28Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/the-arcade-build-a-thon-giveaway/422341"
