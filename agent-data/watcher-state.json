@@ -121,11 +121,11 @@
   },
   "youtube_channels": {
     "google-cloud-tech": {
-      "last_success_at": "2026-12-15T17:35:17Z",
+      "last_success_at": "2026-12-15T18:52:06Z",
       "feed_method": "public_atom"
     },
     "google-cloud": {
-      "last_success_at": "2026-12-15T17:35:17Z",
+      "last_success_at": "2026-12-15T18:52:06Z",
       "feed_method": "public_atom"
     }
   }
