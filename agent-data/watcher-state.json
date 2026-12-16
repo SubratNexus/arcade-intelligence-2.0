@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T02:49:02Z",
+  "updated_at": "2026-12-16T06:59:06Z",
   "topics": {
     "416349": {
       "last_activity_at": "2026-12-15T07:26:56.698Z",
@@ -107,7 +107,7 @@
       "first_seen_at": "2026-11-26T20:59:56Z"
     },
     "421866": {
-      "last_activity_at": "2026-12-15T21:19:28.908Z",
+      "last_activity_at": "2026-12-16T06:42:47.532Z",
       "first_seen_at": "2026-12-10T10:51:26Z"
     },
     "422341": {
@@ -125,7 +125,7 @@
       "feed_method": "public_atom"
     },
     "google-cloud": {
-      "last_success_at": "2026-12-16T05:47:11Z",
+      "last_success_at": "2026-12-16T06:59:06Z",
       "feed_method": "public_atom"
     }
   }
