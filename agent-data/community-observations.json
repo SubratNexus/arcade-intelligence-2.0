@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T23:24:49Z",
+  "updated_at": "2026-12-16T02:49:02Z",
   "observations": [
     {
       "observation_id": "discourse:298441",
@@ -769,21 +769,21 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/the-arcade-build-a-thon-faqs/422340",
       "published_at": "2026-12-11T16:23:01.233Z",
-      "last_activity_at": "2026-12-12T02:49:30.217Z",
+      "last_activity_at": "2026-12-16T02:05:15.694Z",
       "title": "The Arcade Build-a-thon FAQs",
       "text_excerpt": "A lot of people have already jumped into building their AI agents with the Arcade Build-a-thon and sharing questions along the way, so we put together everything you need to know to get through the event smoothly and avoid the common snags: Accounts, credits, and project limits Got a CRED-102 error? We recommend using the same email for Arcade and Google Cloud, but if your main account gives you a CRED-102 error, you can use a different personal email to claim the $5 credits and deploy your project. It won’t affect your eligibility. Just make sure both emails have a public Google Developer Program profile with the GEAR and Arcade - GEAR badges. On the verification form, put your Arcade-subscribed email (where you want the points) in the Arcade field, and your project owner email in the GCP field. Getting a “reached the project limit” error? Even if you haven’t created any projects, this happens sometimes. The fastest fix is to use another personal Gmail account that can create projects normally (just make sure it also has a public profile with both badges) and claim a fresh $5 credit window when you’re ready to finish in one go. If you want to stay on the same account, click Request Increase inside the error message to ask for 1 extra project slot. Quota reviews take up to 2 business days, so wait for approval before claiming your 8 to 10 hour credit window. Stuck on a 504: Timeout error? This happens when traffic is high. Refreshing or clearing your browser cache and cookies usually fixes it. A good habit before claiming credits is to open every course module and the Step 7 verification form in separate tabs first (the form is static, so you don’t need to refresh it). Only claim your credits once all the pages load properly. Timing, re-attempts, and the dashboard Submit within 10 hours: Once you claim your credits, you have 10 hours to follow the steps and submit the verification form. Do not close your billing account or delete your project before you get your verification email. We cannot do manual reviews if your project or billing account goes offline before automated checks finish, and support leads cannot issue fresh credit links. If your trial expired before you could submit: Wait for the next day’s credit cycle to open, claim fresh credits, and redeploy a new active agent. Make sure to record a fresh demo video of your new deployment and submit a fresh form so everything matches. Blue arrow instead of a green checkmark: If the “Claim your Google Cloud credits” module still shows a blue arrow on your dashboard after you’re done, don’t worry about it. The course page is read-only and doesn’t track activity. You don’t need green checkmarks; only your deployment and verification form count. Billing and charges Will you be charged after the $5 credits expire? No. The temporary event billing account expires on its own and stops all resources automatically. You will only be charged if you manually go into Manage Billing Accounts in the Google Cloud Console and attach your Build-a-thon project to your personal billing account. Closing the account and UPI AutoPay: It’s best to leave the temporary billing account alone and let it expire on its own (though once you get your confirmation email, you can close it and delete the project if you want). If you have an active UPI AutoPay mandate on a separate, closed personal billing account, revoking it won’t affect your Build-a-thon billing account. Still, it’s safest to wait until you get your verification email before changing any billing settings. Fixing mistakes on the verification form Made a typo? Just submit the form again with the right details. The system automatically uses your latest submission for any checks that haven’t been completed yet. You don’t need to reach out to support. Submitted a private Google Drive link instead of your social post? The 6 base points are checked separately from the 1 bonus point, so your 6 points are safe once your agent is verified. To get the bonus point, just resubmit the form with the exact same details and replace the link with your public social post URL. Put in the wrong email address? We can’t edit emails on an existing submission (to prevent points spoofing), so you’ll need to do a fresh submission: To change your Arcade email: Redo the course using a brand-new Google Cloud email (one you haven’t submitted before) and submit a fresh form with your correct Arcade email and the new GCP details. To change your Google Cloud email: Keep your same Arcade email, deploy your agent under the new Google Cloud email, and resubmit the form with the new GCP email and project details. As long as your previous agent wasn’t already verified, it will update automatically. Head over to the Google Skills Arcade page to get started, and make sure everything is wrapped up before the season ends and use this giveaway to bump up your tier. Once your agent is live, share it with #GoogleCloud , #GEAR , and #ArcadeBuildathon so the entire c",
       "event_type": "bonus_event",
       "publisher_authority": "google_staff_group",
       "is_google_staff_author": true,
       "author_verification_method": "discourse_google_staff_group",
-      "reply_count": 1,
+      "reply_count": 2,
       "discussion_signals": {
         "positive_report_phrase_hits": 0,
         "negative_or_uncertain_phrase_hits": 0
       },
       "image_references": [],
       "first_seen_at": "2026-12-11T16:38:43Z",
-      "last_seen_at": "2026-12-12T04:09:08Z",
+      "last_seen_at": "2026-12-16T02:48:59Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     },
     {
