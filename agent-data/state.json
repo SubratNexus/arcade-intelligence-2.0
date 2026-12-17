@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T08:26:24Z",
+  "updated_at": "2026-12-17T08:23:55Z",
   "images": {
     "96a25bc6882ee2d48b7b3d4ebe30dc20ef2bc28c3a70f2f0beb7c876640b7fa5": {
       "title": "Google Skills",
@@ -15,7 +15,7 @@
       "source_url": "https://www.skills.google",
       "badge_url": "https://www.skills.google/",
       "first_seen": "2026-11-26T16:20:18Z",
-      "last_seen": "2026-12-16T08:26:24Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "248d87bfd52b454a0c1fb83c0fcc542c57878ebd9da559f1118c1ddce2634cf9": {
       "title": "Google Skills",
@@ -585,7 +585,7 @@
       "source_url": "https://www.skills.google/collections/cloud",
       "badge_url": "https://www.skills.google/collections/cloud",
       "first_seen": "2026-11-28T08:29:53Z",
-      "last_seen": "2026-12-13T09:20:22Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "e8222ad76861153404fdbfabc21a8285ee7495f54254b8e67639529e1c2b3f29": {
       "title": "Cloud | Google Skills",
@@ -675,7 +675,7 @@
       "source_url": "https://www.skills.google/paths",
       "badge_url": "https://www.skills.google/paths",
       "first_seen": "2026-11-29T08:29:45Z",
-      "last_seen": "2026-12-16T08:26:24Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "e29cf8ea06477b536d6f683969c4a7af449b562ed1c508dd3ef9f4c65fe5f6e1": {
       "title": "Choose Your Learning Path | Google Skills",
@@ -870,7 +870,7 @@
       "source_url": "https://www.skills.google/paths",
       "badge_url": "https://www.skills.google/paths",
       "first_seen": "2026-11-30T09:05:42Z",
-      "last_seen": "2026-11-30T09:05:42Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "d017c268e09f5facdcc6db4be356a930949f67c029ee9077310daea963166bef": {
       "title": "Choose Your Learning Path | Google Skills",
@@ -900,7 +900,7 @@
       "source_url": "https://www.skills.google/paths",
       "badge_url": "https://www.skills.google/paths",
       "first_seen": "2026-11-30T09:05:42Z",
-      "last_seen": "2026-11-30T09:05:42Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "f27145305cabb1867e093dc2591dc860185be2955efd9b732d6075f6dfe45e60": {
       "title": "Cloud | Google Skills",
@@ -1410,7 +1410,7 @@
       "source_url": "https://www.skills.google",
       "badge_url": "https://www.skills.google",
       "first_seen": "2026-12-10T09:41:04Z",
-      "last_seen": "2026-12-16T08:26:24Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "6dc1a0f0fe4a9a8f5dd0d90fea2029a0988a7ecc8bb949eec8f0d2b6a0898222": {
       "title": "Google Skills",
@@ -1425,7 +1425,7 @@
       "source_url": "https://www.skills.google",
       "badge_url": "https://www.skills.google",
       "first_seen": "2026-12-10T09:41:04Z",
-      "last_seen": "2026-12-16T08:26:24Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "a458690e25ccb70cad7a16d6dcb7757a862c2f1d2ccb86af762ed2b9d146c682": {
       "title": "Google Skills",
@@ -1440,7 +1440,7 @@
       "source_url": "https://www.skills.google",
       "badge_url": "https://www.skills.google",
       "first_seen": "2026-12-10T09:41:04Z",
-      "last_seen": "2026-12-16T08:26:24Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "5fe7741632f287e729066e395b5b7c5fd7ef295cc3b5c4250e61fb5f9215cd6c": {
       "title": "Google Skills",
@@ -1455,7 +1455,7 @@
       "source_url": "https://www.skills.google",
       "badge_url": "https://www.skills.google",
       "first_seen": "2026-12-10T09:41:04Z",
-      "last_seen": "2026-12-13T09:20:22Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "8bbece113dbceeca3e885d7862e1685ae98dccc010ff1524219bb4205d384681": {
       "title": "Choose Your Learning Path | Google Skills",
@@ -1801,6 +1801,96 @@
       "badge_url": "https://www.skills.google/collections/cloud",
       "first_seen": "2026-12-15T09:37:42Z",
       "last_seen": "2026-12-15T09:37:42Z"
+    },
+    "b39e52ddd484be6aa583bd3baafe3d782ee729f42bc37eb2f56c895052fdaebd": {
+      "title": "Google Skills",
+      "category": "unknown",
+      "verified": false,
+      "status": "candidate",
+      "confidence": 0.0,
+      "evidence": "No reliable category label found",
+      "ai_suggestion": null,
+      "image_sha256": "b39e52ddd484be6aa583bd3baafe3d782ee729f42bc37eb2f56c895052fdaebd",
+      "image_url": "https://cdn.qwiklabs.com/assets/google_cloud_gear-8fc459e27583e4c5229c2a0831f49753571f3b0d.png",
+      "source_url": "https://www.skills.google",
+      "badge_url": "https://www.skills.google",
+      "first_seen": "2026-12-17T08:23:55Z",
+      "last_seen": "2026-12-17T08:23:55Z"
+    },
+    "03194656f43a92c5e2b1347e01d377c02a5d309fccc4822b81a45a88739b7287": {
+      "title": "Choose Your Learning Path | Google Skills",
+      "category": "unknown",
+      "verified": false,
+      "status": "candidate",
+      "confidence": 0.0,
+      "evidence": "No reliable category label found",
+      "ai_suggestion": null,
+      "image_sha256": "03194656f43a92c5e2b1347e01d377c02a5d309fccc4822b81a45a88739b7287",
+      "image_url": "https://cdn.qwiklabs.com/assets/learning_plans/shape-bottom-d9b3593d0a49b8cfee12a14ea4157e9a3126aac2.svg",
+      "source_url": "https://www.skills.google/paths",
+      "badge_url": "https://www.skills.google/paths",
+      "first_seen": "2026-12-17T08:23:55Z",
+      "last_seen": "2026-12-17T08:23:55Z"
+    },
+    "0539b81f388c283cb014e50ac3d2ce4693eb3220d321e94e08e3360b894b8439": {
+      "title": "Cloud | Google Skills",
+      "category": "unknown",
+      "verified": false,
+      "status": "candidate",
+      "confidence": 0.0,
+      "evidence": "No reliable category label found",
+      "ai_suggestion": null,
+      "image_sha256": "0539b81f388c283cb014e50ac3d2ce4693eb3220d321e94e08e3360b894b8439",
+      "image_url": "https://cdn.qwiklabs.com/assets/collections/shape-left-9877b94672068f31bc7524ab550629dc3c35d450.svg",
+      "source_url": "https://www.skills.google/collections/cloud",
+      "badge_url": "https://www.skills.google/collections/cloud",
+      "first_seen": "2026-12-17T08:23:55Z",
+      "last_seen": "2026-12-17T08:23:55Z"
+    },
+    "b0e535ea44ee008e6c0dd83293487e16ac037310cbec0822b12cc6b67dfe40dc": {
+      "title": "Cloud | Google Skills",
+      "category": "unknown",
+      "verified": false,
+      "status": "candidate",
+      "confidence": 0.0,
+      "evidence": "No reliable category label found",
+      "ai_suggestion": null,
+      "image_sha256": "b0e535ea44ee008e6c0dd83293487e16ac037310cbec0822b12cc6b67dfe40dc",
+      "image_url": "https://cdn.qwiklabs.com/assets/collections/shape-top-middle-2e8b4a883838a0945f0b644eddc1d3b004a5e1ba.svg",
+      "source_url": "https://www.skills.google/collections/cloud",
+      "badge_url": "https://www.skills.google/collections/cloud",
+      "first_seen": "2026-12-17T08:23:55Z",
+      "last_seen": "2026-12-17T08:23:55Z"
+    },
+    "34e72fffa2a333e1d978285c870bd3cdabdf64da7dd63c2c3203d899521078e3": {
+      "title": "Cloud | Google Skills",
+      "category": "unknown",
+      "verified": false,
+      "status": "candidate",
+      "confidence": 0.0,
+      "evidence": "No reliable category label found",
+      "ai_suggestion": null,
+      "image_sha256": "34e72fffa2a333e1d978285c870bd3cdabdf64da7dd63c2c3203d899521078e3",
+      "image_url": "https://cdn.qwiklabs.com/assets/snippet_defaults/collections-media-img-cloud-8fc459e27583e4c5229c2a0831f49753571f3b0d.png",
+      "source_url": "https://www.skills.google/collections/cloud",
+      "badge_url": "https://www.skills.google/collections/cloud",
+      "first_seen": "2026-12-17T08:23:55Z",
+      "last_seen": "2026-12-17T08:23:55Z"
+    },
+    "fa509fa5741ed977e52c81714ed5b3d968184823fb8f42b8af3fbb8b429ce064": {
+      "title": "Cloud | Google Skills",
+      "category": "unknown",
+      "verified": false,
+      "status": "candidate",
+      "confidence": 0.0,
+      "evidence": "No reliable category label found",
+      "ai_suggestion": null,
+      "image_sha256": "fa509fa5741ed977e52c81714ed5b3d968184823fb8f42b8af3fbb8b429ce064",
+      "image_url": "https://cdn.qwiklabs.com/assets/snippet_defaults/collections-visual-img-cloud-b5da24b61a33a4d23bc37644e4a0e639501a602f.png",
+      "source_url": "https://www.skills.google/collections/cloud",
+      "badge_url": "https://www.skills.google/collections/cloud",
+      "first_seen": "2026-12-17T08:23:55Z",
+      "last_seen": "2026-12-17T08:23:55Z"
     }
   },
   "records": {
@@ -1817,7 +1907,7 @@
       "source_url": "https://www.skills.google",
       "badge_url": "https://www.skills.google/",
       "first_seen": "2026-11-26T16:20:18Z",
-      "last_seen": "2026-12-16T08:26:24Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "248d87bfd52b454a0c1fb83c0fcc542c57878ebd9da559f1118c1ddce2634cf9": {
       "title": "Google Skills",
@@ -2387,7 +2477,7 @@
       "source_url": "https://www.skills.google/collections/cloud",
       "badge_url": "https://www.skills.google/collections/cloud",
       "first_seen": "2026-11-28T08:29:53Z",
-      "last_seen": "2026-12-13T09:20:22Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "e8222ad76861153404fdbfabc21a8285ee7495f54254b8e67639529e1c2b3f29": {
       "title": "Cloud | Google Skills",
@@ -2477,7 +2567,7 @@
       "source_url": "https://www.skills.google/paths",
       "badge_url": "https://www.skills.google/paths",
       "first_seen": "2026-11-29T08:29:45Z",
-      "last_seen": "2026-12-16T08:26:24Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "e29cf8ea06477b536d6f683969c4a7af449b562ed1c508dd3ef9f4c65fe5f6e1": {
       "title": "Choose Your Learning Path | Google Skills",
@@ -2672,7 +2762,7 @@
       "source_url": "https://www.skills.google/paths",
       "badge_url": "https://www.skills.google/paths",
       "first_seen": "2026-11-30T09:05:42Z",
-      "last_seen": "2026-11-30T09:05:42Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "d017c268e09f5facdcc6db4be356a930949f67c029ee9077310daea963166bef": {
       "title": "Choose Your Learning Path | Google Skills",
@@ -2702,7 +2792,7 @@
       "source_url": "https://www.skills.google/paths",
       "badge_url": "https://www.skills.google/paths",
       "first_seen": "2026-11-30T09:05:42Z",
-      "last_seen": "2026-11-30T09:05:42Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "f27145305cabb1867e093dc2591dc860185be2955efd9b732d6075f6dfe45e60": {
       "title": "Cloud | Google Skills",
@@ -3212,7 +3302,7 @@
       "source_url": "https://www.skills.google",
       "badge_url": "https://www.skills.google",
       "first_seen": "2026-12-10T09:41:04Z",
-      "last_seen": "2026-12-16T08:26:24Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "6dc1a0f0fe4a9a8f5dd0d90fea2029a0988a7ecc8bb949eec8f0d2b6a0898222": {
       "title": "Google Skills",
@@ -3227,7 +3317,7 @@
       "source_url": "https://www.skills.google",
       "badge_url": "https://www.skills.google",
       "first_seen": "2026-12-10T09:41:04Z",
-      "last_seen": "2026-12-16T08:26:24Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "a458690e25ccb70cad7a16d6dcb7757a862c2f1d2ccb86af762ed2b9d146c682": {
       "title": "Google Skills",
@@ -3242,7 +3332,7 @@
       "source_url": "https://www.skills.google",
       "badge_url": "https://www.skills.google",
       "first_seen": "2026-12-10T09:41:04Z",
-      "last_seen": "2026-12-16T08:26:24Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "5fe7741632f287e729066e395b5b7c5fd7ef295cc3b5c4250e61fb5f9215cd6c": {
       "title": "Google Skills",
@@ -3257,7 +3347,7 @@
       "source_url": "https://www.skills.google",
       "badge_url": "https://www.skills.google",
       "first_seen": "2026-12-10T09:41:04Z",
-      "last_seen": "2026-12-13T09:20:22Z"
+      "last_seen": "2026-12-17T08:23:55Z"
     },
     "8bbece113dbceeca3e885d7862e1685ae98dccc010ff1524219bb4205d384681": {
       "title": "Choose Your Learning Path | Google Skills",
@@ -3603,6 +3693,96 @@
       "badge_url": "https://www.skills.google/collections/cloud",
       "first_seen": "2026-12-15T09:37:42Z",
       "last_seen": "2026-12-15T09:37:42Z"
+    },
+    "b39e52ddd484be6aa583bd3baafe3d782ee729f42bc37eb2f56c895052fdaebd": {
+      "title": "Google Skills",
+      "category": "unknown",
+      "verified": false,
+      "status": "candidate",
+      "confidence": 0.0,
+      "evidence": "No reliable category label found",
+      "ai_suggestion": null,
+      "image_sha256": "b39e52ddd484be6aa583bd3baafe3d782ee729f42bc37eb2f56c895052fdaebd",
+      "image_url": "https://cdn.qwiklabs.com/assets/google_cloud_gear-8fc459e27583e4c5229c2a0831f49753571f3b0d.png",
+      "source_url": "https://www.skills.google",
+      "badge_url": "https://www.skills.google",
+      "first_seen": "2026-12-17T08:23:55Z",
+      "last_seen": "2026-12-17T08:23:55Z"
+    },
+    "03194656f43a92c5e2b1347e01d377c02a5d309fccc4822b81a45a88739b7287": {
+      "title": "Choose Your Learning Path | Google Skills",
+      "category": "unknown",
+      "verified": false,
+      "status": "candidate",
+      "confidence": 0.0,
+      "evidence": "No reliable category label found",
+      "ai_suggestion": null,
+      "image_sha256": "03194656f43a92c5e2b1347e01d377c02a5d309fccc4822b81a45a88739b7287",
+      "image_url": "https://cdn.qwiklabs.com/assets/learning_plans/shape-bottom-d9b3593d0a49b8cfee12a14ea4157e9a3126aac2.svg",
+      "source_url": "https://www.skills.google/paths",
+      "badge_url": "https://www.skills.google/paths",
+      "first_seen": "2026-12-17T08:23:55Z",
+      "last_seen": "2026-12-17T08:23:55Z"
+    },
+    "0539b81f388c283cb014e50ac3d2ce4693eb3220d321e94e08e3360b894b8439": {
+      "title": "Cloud | Google Skills",
+      "category": "unknown",
+      "verified": false,
+      "status": "candidate",
+      "confidence": 0.0,
+      "evidence": "No reliable category label found",
+      "ai_suggestion": null,
+      "image_sha256": "0539b81f388c283cb014e50ac3d2ce4693eb3220d321e94e08e3360b894b8439",
+      "image_url": "https://cdn.qwiklabs.com/assets/collections/shape-left-9877b94672068f31bc7524ab550629dc3c35d450.svg",
+      "source_url": "https://www.skills.google/collections/cloud",
+      "badge_url": "https://www.skills.google/collections/cloud",
+      "first_seen": "2026-12-17T08:23:55Z",
+      "last_seen": "2026-12-17T08:23:55Z"
+    },
+    "b0e535ea44ee008e6c0dd83293487e16ac037310cbec0822b12cc6b67dfe40dc": {
+      "title": "Cloud | Google Skills",
+      "category": "unknown",
+      "verified": false,
+      "status": "candidate",
+      "confidence": 0.0,
+      "evidence": "No reliable category label found",
+      "ai_suggestion": null,
+      "image_sha256": "b0e535ea44ee008e6c0dd83293487e16ac037310cbec0822b12cc6b67dfe40dc",
+      "image_url": "https://cdn.qwiklabs.com/assets/collections/shape-top-middle-2e8b4a883838a0945f0b644eddc1d3b004a5e1ba.svg",
+      "source_url": "https://www.skills.google/collections/cloud",
+      "badge_url": "https://www.skills.google/collections/cloud",
+      "first_seen": "2026-12-17T08:23:55Z",
+      "last_seen": "2026-12-17T08:23:55Z"
+    },
+    "34e72fffa2a333e1d978285c870bd3cdabdf64da7dd63c2c3203d899521078e3": {
+      "title": "Cloud | Google Skills",
+      "category": "unknown",
+      "verified": false,
+      "status": "candidate",
+      "confidence": 0.0,
+      "evidence": "No reliable category label found",
+      "ai_suggestion": null,
+      "image_sha256": "34e72fffa2a333e1d978285c870bd3cdabdf64da7dd63c2c3203d899521078e3",
+      "image_url": "https://cdn.qwiklabs.com/assets/snippet_defaults/collections-media-img-cloud-8fc459e27583e4c5229c2a0831f49753571f3b0d.png",
+      "source_url": "https://www.skills.google/collections/cloud",
+      "badge_url": "https://www.skills.google/collections/cloud",
+      "first_seen": "2026-12-17T08:23:55Z",
+      "last_seen": "2026-12-17T08:23:55Z"
+    },
+    "fa509fa5741ed977e52c81714ed5b3d968184823fb8f42b8af3fbb8b429ce064": {
+      "title": "Cloud | Google Skills",
+      "category": "unknown",
+      "verified": false,
+      "status": "candidate",
+      "confidence": 0.0,
+      "evidence": "No reliable category label found",
+      "ai_suggestion": null,
+      "image_sha256": "fa509fa5741ed977e52c81714ed5b3d968184823fb8f42b8af3fbb8b429ce064",
+      "image_url": "https://cdn.qwiklabs.com/assets/snippet_defaults/collections-visual-img-cloud-b5da24b61a33a4d23bc37644e4a0e639501a602f.png",
+      "source_url": "https://www.skills.google/collections/cloud",
+      "badge_url": "https://www.skills.google/collections/cloud",
+      "first_seen": "2026-12-17T08:23:55Z",
+      "last_seen": "2026-12-17T08:23:55Z"
     }
   }
 }
