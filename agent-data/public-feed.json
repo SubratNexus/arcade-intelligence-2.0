@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T08:08:46Z",
+  "generated_at": "2026-12-18T08:25:05Z",
   "knowledge_version": "7b887dd7b1527b75",
   "agent": "Arcade Intelligence",
   "programme_events": [
@@ -801,7 +801,7 @@
       "badge_url": "https://www.skills.google/",
       "image_url": "https://cdn.qwiklabs.com/lqJbxogu4tSLez1OvjDcIO8rwow6cPLwvrfIdmQLf6U%3D",
       "review_status": "pending_review",
-      "last_seen": "2026-12-17T08:23:55Z"
+      "last_seen": "2026-12-18T08:24:18Z"
     },
     {
       "title": "Google Skills",
@@ -1450,7 +1450,7 @@
       "badge_url": "https://www.skills.google/collections/cloud",
       "image_url": "https://cdn.qwiklabs.com/assets/collections/shape-top-middle-2e8b4a883838a0945f0b644eddc1d3b004a5e1ba.svg",
       "review_status": "pending_review",
-      "last_seen": "2026-12-11T09:26:10Z"
+      "last_seen": "2026-12-18T08:24:18Z"
     },
     {
       "title": "Cloud | Google Skills",
@@ -1604,7 +1604,7 @@
       "badge_url": "https://www.skills.google",
       "image_url": "https://cdn.qwiklabs.com/assets/superG-64a6de5b41c3bc42da1c699bf0cf0fe6e9adbd38.svg",
       "review_status": "pending_review",
-      "last_seen": "2026-12-17T08:23:55Z"
+      "last_seen": "2026-12-18T08:24:18Z"
     },
     {
       "title": "Choose Your Learning Path | Google Skills",
@@ -1692,7 +1692,7 @@
       "badge_url": "https://www.skills.google/paths",
       "image_url": "https://cdn.qwiklabs.com/assets/learning_plans/continue_shape-c4eda115336c4874b3e915af509d52c4e1f416c8.svg",
       "review_status": "pending_review",
-      "last_seen": "2026-12-13T09:20:22Z"
+      "last_seen": "2026-12-18T08:24:18Z"
     },
     {
       "title": "Cloud | Google Skills",
@@ -1758,7 +1758,7 @@
       "badge_url": "https://www.skills.google/collections/cloud",
       "image_url": "https://cdn.qwiklabs.com/assets/snippet_defaults/collections-visual-img-cloud-b5da24b61a33a4d23bc37644e4a0e639501a602f.png",
       "review_status": "pending_review",
-      "last_seen": "2026-12-13T09:20:22Z"
+      "last_seen": "2026-12-18T08:24:18Z"
     },
     {
       "title": "Google Skills",
@@ -1896,7 +1896,7 @@
   "youtube_videos": [],
   "catalogue_summary": {
     "catalogue_version": "1.1.0",
-    "last_run_at": "2026-12-17T08:23:55Z",
+    "last_run_at": "2026-12-18T08:24:18Z",
     "status": "ok",
     "verified_skill_badges": 0,
     "verified_arcade_games": 0,
