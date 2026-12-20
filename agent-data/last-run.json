@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-19T08:11:19Z",
-  "finished_at": "2026-12-19T08:12:06Z",
+  "started_at": "2026-12-20T08:13:14Z",
+  "finished_at": "2026-12-20T08:14:10Z",
   "status": "ok",
   "stats": {
     "pages_crawled": 15,
@@ -11,7 +11,7 @@
     "verified_skill_badges": 1,
     "verified_game_badges": 0,
     "verified_completion_badges": 0,
-    "pending_candidates": 109,
+    "pending_candidates": 112,
     "ai_api_calls": 0,
     "external_ai_enabled": false,
     "page_errors": 1,
