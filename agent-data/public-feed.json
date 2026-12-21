@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T07:27:18Z",
+  "generated_at": "2026-12-21T08:40:50Z",
   "knowledge_version": "7b887dd7b1527b75",
   "agent": "Arcade Intelligence",
   "programme_events": [
@@ -801,7 +801,7 @@
       "badge_url": "https://www.skills.google/",
       "image_url": "https://cdn.qwiklabs.com/lqJbxogu4tSLez1OvjDcIO8rwow6cPLwvrfIdmQLf6U%3D",
       "review_status": "pending_review",
-      "last_seen": "2026-12-20T08:13:14Z"
+      "last_seen": "2026-12-21T08:40:03Z"
     },
     {
       "title": "Google Skills",
@@ -1516,7 +1516,7 @@
       "badge_url": "https://www.skills.google/collections/cloud",
       "image_url": "https://cdn.qwiklabs.com/assets/collections/shape-top-2537b963f94f554c338dfb4cb4e86058f06db2f9.svg",
       "review_status": "pending_review",
-      "last_seen": "2026-12-10T09:41:04Z"
+      "last_seen": "2026-12-21T08:40:03Z"
     },
     {
       "title": "Cloud | Google Skills",
@@ -1527,7 +1527,7 @@
       "badge_url": "https://www.skills.google/collections/cloud",
       "image_url": "https://cdn.qwiklabs.com/assets/snippet_defaults/collections-media-img-cloud-8fc459e27583e4c5229c2a0831f49753571f3b0d.png",
       "review_status": "pending_review",
-      "last_seen": "2026-12-10T09:41:04Z"
+      "last_seen": "2026-12-21T08:40:03Z"
     },
     {
       "title": "Google Skills",
@@ -1604,7 +1604,7 @@
       "badge_url": "https://www.skills.google",
       "image_url": "https://cdn.qwiklabs.com/assets/superG-64a6de5b41c3bc42da1c699bf0cf0fe6e9adbd38.svg",
       "review_status": "pending_review",
-      "last_seen": "2026-12-18T08:24:18Z"
+      "last_seen": "2026-12-21T08:40:03Z"
     },
     {
       "title": "Choose Your Learning Path | Google Skills",
@@ -1896,7 +1896,7 @@
   "youtube_videos": [],
   "catalogue_summary": {
     "catalogue_version": "1.1.0",
-    "last_run_at": "2026-12-20T08:13:14Z",
+    "last_run_at": "2026-12-21T08:40:03Z",
     "status": "ok",
     "verified_skill_badges": 0,
     "verified_arcade_games": 0,
