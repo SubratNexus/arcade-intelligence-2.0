@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T14:30:11Z",
+  "generated_at": "2026-12-21T15:26:38Z",
   "items": [
     {
       "item_id": "e1d836e1fe6b74ea56fcc9b0",
@@ -1433,6 +1433,59 @@
       "digest": "bc8a9c2b17791197e8bb3dfdcb5e626f9f62cba8bff24ce7f0182409fd170897",
       "status": "pending",
       "detected_at": "2026-12-11T16:38:53Z",
+      "reviewed_at": null,
+      "review_decision": null,
+      "review_note": null,
+      "warning": "Programme announcement: verify the official source, current dates, eligibility and point wording before approving."
+    },
+    {
+      "item_id": "d1139076dcbda21c367f7b4f",
+      "entity_type": "programme_event",
+      "entity_id": "programme_event:61095e7ff3fb893150f2",
+      "change_type": "add",
+      "title": "Swag Drop: Arcade Sticker Packs",
+      "source_url": "https://discuss.google.dev/t/swag-drop-arcade-sticker-packs/425114",
+      "record": {
+        "event_id": "61095e7ff3fb893150f2",
+        "event_type": "swag_drop",
+        "title": "Swag Drop: Arcade Sticker Packs",
+        "verification_status": "officially_announced",
+        "evidence_score": 0.95,
+        "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
+        "published_at": "2026-12-21T15:17:14.183Z",
+        "last_observed_at": "2026-12-21T15:26:34Z",
+        "source_count": 1,
+        "source_urls": [
+          "https://discuss.google.dev/t/swag-drop-arcade-sticker-packs/425114"
+        ],
+        "sources": [
+          {
+            "source_type": "google_cloud_community",
+            "source_name": "Google Cloud Community — News & Announcements",
+            "source_domain": "discuss.google.dev",
+            "source_url": "https://discuss.google.dev/t/swag-drop-arcade-sticker-packs/425114",
+            "published_at": "2026-12-21T15:17:14.183Z",
+            "publisher_authority": "google_staff_group",
+            "is_google_staff_author": true,
+            "author_verification_method": "discourse_google_staff_group"
+          }
+        ],
+        "explicit_point_mentions": [
+          "74 Arcade Points"
+        ],
+        "tier_mentions": [
+          "Champion",
+          "Legend",
+          "Ranger",
+          "Trooper"
+        ],
+        "human_review_required": true,
+        "notification_approved": false,
+        "review_decision": "pending"
+      },
+      "digest": "85070fe88d0b319e5fa049e90cf47090ae2257f27f74e4394275e2834d7c50c4",
+      "status": "pending",
+      "detected_at": "2026-12-21T15:26:38Z",
       "reviewed_at": null,
       "review_decision": null,
       "review_note": null,

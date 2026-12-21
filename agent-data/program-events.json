@@ -2,9 +2,78 @@
   "schema_version": 1,
   "agent": "Arcade Intelligence",
   "watcher_version": "1.3.2",
-  "event_count": 21,
+  "event_count": 22,
   "verification_policy": "Only a Google Cloud Community first post whose public author metadata contains the exact google_staff group marker can be labelled officially_announced. Forum staff/admin/moderator flags, community replies and creator videos do not independently establish official status. Notifications require an operator decision in review-decisions.json bound to the current approval fingerprint and source URL.",
   "events": [
+    {
+      "event_id": "61095e7ff3fb893150f2",
+      "event_type": "swag_drop",
+      "title": "Swag Drop: Arcade Sticker Packs",
+      "verification_status": "officially_announced",
+      "evidence_score": 0.95,
+      "evidence_score_note": "Heuristic evidence indicator, not a probability or guarantee.",
+      "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
+      "published_at": "2026-12-21T15:17:14.183Z",
+      "last_observed_at": "2026-12-21T15:26:34Z",
+      "source_count": 1,
+      "independent_source_domains": [
+        "discuss.google.dev"
+      ],
+      "sources": [
+        {
+          "source_type": "google_cloud_community",
+          "source_name": "Google Cloud Community — News & Announcements",
+          "source_domain": "discuss.google.dev",
+          "source_url": "https://discuss.google.dev/t/swag-drop-arcade-sticker-packs/425114",
+          "published_at": "2026-12-21T15:17:14.183Z",
+          "publisher_authority": "google_staff_group",
+          "is_google_staff_author": true,
+          "author_verification_method": "discourse_google_staff_group"
+        }
+      ],
+      "source_urls": [
+        "https://discuss.google.dev/t/swag-drop-arcade-sticker-packs/425114"
+      ],
+      "image_references": [
+        {
+          "url": "https://d2yds90mtvelsl.cloudfront.net/original/4X/5/3/b/53b3ca39319b486970a0d811c064d8835437843f.gif",
+          "alt": "Topic preview image"
+        },
+        {
+          "url": "https://d2yds90mtvelsl.cloudfront.net/original/4X/5/4/8/548d64b3812bc080c537d74b11ec2f2a097fa5f4.gif",
+          "alt": "_ 2026 Swag Drop  (15)"
+        },
+        {
+          "url": "https://d2yds90mtvelsl.cloudfront.net/original/4X/b/4/7/b470923f0cfce710a9aafadcb17053b9ab46b22b.gif",
+          "alt": "_ 2026 Swag Drop  (17)"
+        }
+      ],
+      "explicit_point_mentions": [
+        "74 Arcade Points"
+      ],
+      "tier_mentions": [
+        "Champion",
+        "Legend",
+        "Ranger",
+        "Trooper"
+      ],
+      "community_reply_count": 0,
+      "community_positive_phrase_hits": 0,
+      "community_negative_or_uncertain_phrase_hits": 0,
+      "availability_status": "not_assessed",
+      "human_review_required": true,
+      "notification_approved": false,
+      "review_decision": "pending",
+      "reviewed_at": null,
+      "reviewed_source_url": null,
+      "approval_fingerprint": "f7f19db22de99384fa35068344ffc57ab5928063f32e1727404018dd48fdf8e8",
+      "observation_ids": [
+        "discourse:425114"
+      ],
+      "content_fingerprints": [
+        "f1aaad154237fce3db620c1593e6a48acb44ad65ef66741324784de3d5c46ec7"
+      ]
+    },
     {
       "event_id": "5ac934f027bad2229681",
       "event_type": "bonus_event",
@@ -1342,5 +1411,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-21T08:42:38Z"
+  "updated_at": "2026-12-21T15:26:38Z"
 }

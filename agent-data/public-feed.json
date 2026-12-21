@@ -1,9 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T14:30:11Z",
-  "knowledge_version": "7b887dd7b1527b75",
+  "generated_at": "2026-12-21T15:26:38Z",
+  "knowledge_version": "d5a9171aa46314c7",
   "agent": "Arcade Intelligence",
   "programme_events": [
+    {
+      "event_id": "61095e7ff3fb893150f2",
+      "event_type": "swag_drop",
+      "title": "Swag Drop: Arcade Sticker Packs",
+      "verification_status": "officially_announced",
+      "evidence_score": 0.95,
+      "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
+      "published_at": "2026-12-21T15:17:14.183Z",
+      "last_observed_at": "2026-12-21T15:26:34Z",
+      "source_count": 1,
+      "source_urls": [
+        "https://discuss.google.dev/t/swag-drop-arcade-sticker-packs/425114"
+      ],
+      "sources": [
+        {
+          "source_type": "google_cloud_community",
+          "source_name": "Google Cloud Community — News & Announcements",
+          "source_domain": "discuss.google.dev",
+          "source_url": "https://discuss.google.dev/t/swag-drop-arcade-sticker-packs/425114",
+          "published_at": "2026-12-21T15:17:14.183Z",
+          "publisher_authority": "google_staff_group",
+          "is_google_staff_author": true,
+          "author_verification_method": "discourse_google_staff_group"
+        }
+      ],
+      "explicit_point_mentions": [
+        "74 Arcade Points"
+      ],
+      "tier_mentions": [
+        "Champion",
+        "Legend",
+        "Ranger",
+        "Trooper"
+      ],
+      "human_review_required": true,
+      "notification_approved": false,
+      "review_decision": "pending"
+    },
     {
       "event_id": "5ac934f027bad2229681",
       "event_type": "bonus_event",
@@ -1937,6 +1975,17 @@
       "previous_digest": null,
       "current_digest": "e37952be07d9ee69b4e4002a21b0fe15e77b90f3c4f1f0da2b1c53de1084a2d5",
       "detected_at": "2026-12-11T16:38:53Z"
+    },
+    {
+      "entity_type": "programme_event",
+      "entity_id": "programme_event:61095e7ff3fb893150f2",
+      "change_type": "added",
+      "title": "Swag Drop: Arcade Sticker Packs",
+      "source_url": "https://discuss.google.dev/t/swag-drop-arcade-sticker-packs/425114",
+      "verification_status": "officially_announced",
+      "previous_digest": null,
+      "current_digest": "cf017b26a2fca8fab7068341072bb68891fc192774bc52ffbdcc0e965ad15c97",
+      "detected_at": "2026-12-21T15:26:38Z"
     }
   ]
 }
