@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T17:21:07Z",
+  "updated_at": "2026-12-21T18:14:49Z",
   "observations": [
     {
       "observation_id": "discourse:298441",
@@ -793,7 +793,7 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/the-arcade-build-a-thon-giveaway/422341",
       "published_at": "2026-12-11T16:24:59.108Z",
-      "last_activity_at": "2026-12-21T07:56:03.350Z",
+      "last_activity_at": "2026-12-21T18:08:42.655Z",
       "title": "The Arcade Build-a-thon Giveaway",
       "text_excerpt": "The Google Skills Arcade 2026 season is almost over. If you’re staring at your profile right now, counting every single point and wondering if you’ll actually qualify for swags in time, take a breath. We want you guys to finish this season on a high, so we’re giving you a much simpler way to cross that finish line. Say hello to the Arcade Build-a-thon Giveaway . Instead of stressing over the points gap, all you need to do now is complete and verify the Arcade Build-a-thon: Deploy Your AI Agent course, and we’ll give you an automatic one-tier bump on your Arcade swag tier. Here is how it works. Eligibility is based strictly on the Arcade Points you already have before your Build-a-thon points are added (Please Note: if you only reach 18 or 55 points after adding the Build-a-thon points, you won’t be eligible for the Giveaway—you must already be at those point thresholds before completing the agent): Jumping to Trooper Tier (50-point tier): Sitting between 18 and 49 Arcade Points right now? Complete and verify the Build-a-thon, and you’re straight into Trooper Tier. Jumping to Ranger Tier (75-point tier): Already a Trooper with 55 to 74 Arcade Points? Complete and verify the Build-a-thon, and we’ll move you right up to Ranger Tier. Sitting just a few points below the cutoff? Don’t worry—you can still get in on this. Knock out the December games or Skill Badges first to push yourself past the 18-point or 55-point mark, and then complete and verify your Build-a-thon. Already built and verified your agent? If you got ahead of the curve and completed and verified the course between November 23 and December 10—and your points fall into either range above—you’re already sorted. You don’t need to resubmit anything; your tier upgrade will happen automatically. What if you’re already in Ranger, Champion, or Legend Tier? As of now, this tier upgrade giveaway is strictly for No Tier and Trooper Tier learners. If you’re already sitting at Ranger (75–94), Champion (95–119), or Legend (120+), you won’t get a tier jump from this, though you’ll still pick up the usual 6+1 Arcade Points when you finish the Build-a-thon. Go check your points tally, grab the December games and Skill Badges you need to hit the mark, build your skills, and get your AI agent deployed and verified to bump up your Arcade Prize tier! If you face any questions or troubles when building your agent, check out the FAQs here . See you in the Cloud!",
       "event_type": "bonus_event",
@@ -816,7 +816,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T16:38:43Z",
-      "last_seen_at": "2026-12-21T08:42:35Z",
+      "last_seen_at": "2026-12-21T18:14:44Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     },
     {
@@ -826,7 +826,7 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/swag-drop-arcade-sticker-packs/425114",
       "published_at": "2026-12-21T15:17:14.183Z",
-      "last_activity_at": "2026-12-21T17:20:01.078Z",
+      "last_activity_at": "2026-12-21T17:35:13.738Z",
       "title": "Swag Drop: Arcade Sticker Packs",
       "text_excerpt": "You can’t close out a Google Skills Arcade season without something new for your laptop lid—and this time, we’re throwing in something for your desk too. Meet the Arcade Sticker Packs and the Arcade Pen Set. Each A4 sheet brings together 11 precision die-cut decals celebrating Google Cloud, the Google Skills Arcade, Gemini, and the GEAR program. Printed on durable, waterproof holographic vinyl with a rainbow-shiny finish, these stickers catch the light every time you open your laptop—and feel right at home on notebooks, coffee mugs, water bottles, and travel gear. What’s on the sheet: Holographic Vinyl: A rainbow-shiny finish that catches the light from every angle. 11 Die-Cut Stickers: Individually cut so every decal peels cleanly and goes on smoothly. Full A4 Sheet: A generous collection featuring Google Cloud, Gemini, GEAR, and the Arcade program. Waterproof Durability: Made to handle daily wear, moisture, and spills on mugs, bottles, and travel gear. Strong Adhesive: Stays reliably in place on laptops, tablets, notebooks, and other smooth surfaces. Arcade Trooper & Arcade Ranger Tier Arcade Champion & Arcade Legend Tier ** Arcade Pen Set (Arcade Legend Tier Only)** It’s making a comeback! If you missed it before, this community favorite is officially returning for Legend Tier—a four-pen set in classic Google Cloud colors (blue, red, yellow, and green). Each pen has a comfortable grip, a sturdy feel, and a 0.5mm tip with quick-drying black ink that writes smoothly without smudging. Great for meeting notes, rough sketches, or just keeping a decent pen within reach. Note: Images are for reference only. The actual product may differ in shape, size, design, color, or branding. Still a few points shy of Trooper or Ranger Tier as the 2026 season winds down? You still have a path in. With the Arcade Build-a-thon Giveaway , completing and verifying the Arcade Build-a-thon: Deploy Your AI Agent course gives you an automatic one-tier bump if you already hold 18–49 or 55–74 Arcade Points (before Build-a-thon points are added). Check out the full eligibility details here. That officially wraps up the 2026 swag lineup. Keep an eye out for the Arcade Prize Counter details soon, and tell us which sticker is claiming a spot on your setup first. See you in the Cloud!",
       "event_type": "swag_drop",
@@ -853,7 +853,7 @@
         }
       ],
       "first_seen_at": "2026-12-21T15:26:31Z",
-      "last_seen_at": "2026-12-21T17:21:01Z",
+      "last_seen_at": "2026-12-21T18:14:46Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     }
   ]
