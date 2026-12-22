@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T11:20:47Z",
+  "updated_at": "2026-12-22T12:21:43Z",
   "observations": [
     {
       "observation_id": "discourse:298441",
@@ -826,7 +826,7 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/swag-drop-arcade-sticker-packs/425114",
       "published_at": "2026-12-21T15:17:14.183Z",
-      "last_activity_at": "2026-12-22T10:19:30.646Z",
+      "last_activity_at": "2026-12-22T12:12:49.113Z",
       "title": "Swag Drop: Arcade Sticker Packs",
       "text_excerpt": "You can’t close out a Google Skills Arcade season without something new for your laptop lid—and this time, we’re throwing in something for your desk too. Meet the Arcade Sticker Packs and the Arcade Pen Set. Each A4 sheet brings together 11 precision die-cut decals celebrating Google Cloud, the Google Skills Arcade, Gemini, and the GEAR program. Printed on durable, waterproof holographic vinyl with a rainbow-shiny finish, these stickers catch the light every time you open your laptop—and feel right at home on notebooks, coffee mugs, water bottles, and travel gear. What’s on the sheet: Holographic Vinyl: A rainbow-shiny finish that catches the light from every angle. 11 Die-Cut Stickers: Individually cut so every decal peels cleanly and goes on smoothly. Full A4 Sheet: A generous collection featuring Google Cloud, Gemini, GEAR, and the Arcade program. Waterproof Durability: Made to handle daily wear, moisture, and spills on mugs, bottles, and travel gear. Strong Adhesive: Stays reliably in place on laptops, tablets, notebooks, and other smooth surfaces. Arcade Trooper & Arcade Ranger Tier Arcade Champion & Arcade Legend Tier ** Arcade Pen Set (Arcade Legend Tier Only)** It’s making a comeback! If you missed it before, this community favorite is officially returning for Legend Tier—a four-pen set in classic Google Cloud colors (blue, red, yellow, and green). Each pen has a comfortable grip, a sturdy feel, and a 0.5mm tip with quick-drying black ink that writes smoothly without smudging. Great for meeting notes, rough sketches, or just keeping a decent pen within reach. Note: Images are for reference only. The actual product may differ in shape, size, design, color, or branding. Still a few points shy of Trooper or Ranger Tier as the 2026 season winds down? You still have a path in. With the Arcade Build-a-thon Giveaway , completing and verifying the Arcade Build-a-thon: Deploy Your AI Agent course gives you an automatic one-tier bump if you already hold 18–49 or 55–74 Arcade Points (before Build-a-thon points are added). Check out the full eligibility details here. That officially wraps up the 2026 swag lineup. Keep an eye out for the Arcade Prize Counter details soon, and tell us which sticker is claiming a spot on your setup first. See you in the Cloud!",
       "event_type": "swag_drop",
@@ -853,7 +853,7 @@
         }
       ],
       "first_seen_at": "2026-12-21T15:26:31Z",
-      "last_seen_at": "2026-12-22T10:27:01Z",
+      "last_seen_at": "2026-12-22T12:21:40Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     }
   ]
