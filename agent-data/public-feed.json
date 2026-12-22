@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T08:14:26Z",
+  "generated_at": "2026-12-22T08:28:42Z",
   "knowledge_version": "d5a9171aa46314c7",
   "agent": "Arcade Intelligence",
   "programme_events": [
@@ -839,7 +839,7 @@
       "badge_url": "https://www.skills.google/",
       "image_url": "https://cdn.qwiklabs.com/lqJbxogu4tSLez1OvjDcIO8rwow6cPLwvrfIdmQLf6U%3D",
       "review_status": "pending_review",
-      "last_seen": "2026-12-21T08:40:03Z"
+      "last_seen": "2026-12-22T08:27:54Z"
     },
     {
       "title": "Google Skills",
@@ -1224,7 +1224,7 @@
       "badge_url": "https://www.skills.google/paths",
       "image_url": "https://cdn.qwiklabs.com/assets/learning_plans/shape-middle-a7acd295d179fbde8fd1e534f6de5e5e2d46a452.svg",
       "review_status": "pending_review",
-      "last_seen": "2026-12-20T08:13:14Z"
+      "last_seen": "2026-12-22T08:27:54Z"
     },
     {
       "title": "Choose Your Learning Path | Google Skills",
@@ -1301,7 +1301,7 @@
       "badge_url": "https://www.skills.google/collections/cloud",
       "image_url": "https://cdn.qwiklabs.com/assets/snippet_defaults/collections-visual-img-cloud-b5da24b61a33a4d23bc37644e4a0e639501a602f.png",
       "review_status": "pending_review",
-      "last_seen": "2026-12-15T09:37:42Z"
+      "last_seen": "2026-12-22T08:27:54Z"
     },
     {
       "title": "Google Skills",
@@ -1488,7 +1488,7 @@
       "badge_url": "https://www.skills.google/collections/cloud",
       "image_url": "https://cdn.qwiklabs.com/assets/collections/shape-top-middle-2e8b4a883838a0945f0b644eddc1d3b004a5e1ba.svg",
       "review_status": "pending_review",
-      "last_seen": "2026-12-18T08:24:18Z"
+      "last_seen": "2026-12-22T08:27:54Z"
     },
     {
       "title": "Cloud | Google Skills",
@@ -1642,7 +1642,7 @@
       "badge_url": "https://www.skills.google",
       "image_url": "https://cdn.qwiklabs.com/assets/superG-64a6de5b41c3bc42da1c699bf0cf0fe6e9adbd38.svg",
       "review_status": "pending_review",
-      "last_seen": "2026-12-21T08:40:03Z"
+      "last_seen": "2026-12-22T08:27:54Z"
     },
     {
       "title": "Choose Your Learning Path | Google Skills",
@@ -1934,7 +1934,7 @@
   "youtube_videos": [],
   "catalogue_summary": {
     "catalogue_version": "1.1.0",
-    "last_run_at": "2026-12-21T08:40:03Z",
+    "last_run_at": "2026-12-22T08:27:54Z",
     "status": "ok",
     "verified_skill_badges": 0,
     "verified_arcade_games": 0,
