@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T09:28:52Z",
+  "generated_at": "2026-12-24T10:31:54Z",
   "knowledge_version": "d5a9171aa46314c7",
   "agent": "Arcade Intelligence",
   "programme_events": [
@@ -263,7 +263,7 @@
       "evidence_score": 0.95,
       "verification_explanation": "The originating Google Cloud Community post author has the exact public google_staff group marker in Discourse user metadata. Forum moderator/admin privileges alone are not accepted as proof of Google employment.",
       "published_at": "2026-11-13T18:11:36.414Z",
-      "last_observed_at": "2026-12-10T19:33:07Z",
+      "last_observed_at": "2026-12-24T10:31:51Z",
       "source_count": 1,
       "source_urls": [
         "https://discuss.google.dev/t/swag-drop-the-arcade-vacuum-tumbler/413540"
