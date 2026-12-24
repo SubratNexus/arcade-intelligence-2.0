@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T14:28:07Z",
+  "updated_at": "2026-12-24T15:27:18Z",
   "observations": [
     {
       "observation_id": "discourse:298441",
@@ -624,14 +624,14 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/swag-drop-the-arcade-vacuum-tumbler/413540",
       "published_at": "2026-11-13T18:11:36.414Z",
-      "last_activity_at": "2026-12-24T09:45:13.861Z",
+      "last_activity_at": "2026-12-24T14:40:39.875Z",
       "title": "Swag Drop: The Arcade Vacuum Tumbler",
       "text_excerpt": "Some status updates and rewards mean more than just a box arriving at your door—they’re a quiet nod to the fact that someone noticed the late nights, the heavy lifting, and the dedication you bring to this community. To celebrate our Champion and Legend tier members who continuously raise the bar, we’re dropping something special: the Arcade Vacuum Tumbler . Finished in a sleek black matte with official Google Cloud branding, built with 24-hour cold retention, and designed with a clever detachable base for your desk or your commute, it’s our way of saying thank you for everything you do. Here’s why it belongs in your rotation: Exclusive Capacity & Finish: Generous 680ml (23oz) capacity featuring a sleek, durable black powder-coated finish styled with official Google Cloud branding. Premium Materials: Constructed from high-quality, food-grade 304 stainless steel and is 100% BPA-free for safe, everyday sipping. Extended Cooling: Advanced double-wall vacuum insulation guarantees your beverages remain refreshingly ice-cold for up to 24 hours. Health & Convenience: Engineered with a leak-resistant seal and a convenient straw lid for effortless hydration on the move. Rugged Durability: Built for heavy everyday use with a tough, scratch-resistant exterior that holds up to daily travel. Adaptable Anti-Slip Base: Includes a protective rubber boot that prevents slipping and surface damage, which easily detaches when you need to slide it into a tight car cup holder. Don’t leave this sitting on the table because it is built to fuel whatever challenge you take on next See you in the cloud",
       "event_type": "swag_drop",
       "publisher_authority": "google_staff_group",
       "is_google_staff_author": true,
       "author_verification_method": "discourse_google_staff_group",
-      "reply_count": 20,
+      "reply_count": 21,
       "discussion_signals": {
         "positive_report_phrase_hits": 0,
         "negative_or_uncertain_phrase_hits": 0
@@ -643,7 +643,7 @@
         }
       ],
       "first_seen_at": "2026-11-26T20:09:10Z",
-      "last_seen_at": "2026-12-24T10:31:51Z",
+      "last_seen_at": "2026-12-24T15:27:15Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     },
     {
@@ -826,7 +826,7 @@
       "source_domain": "discuss.google.dev",
       "source_url": "https://discuss.google.dev/t/swag-drop-arcade-sticker-packs/425114",
       "published_at": "2026-12-21T15:17:14.183Z",
-      "last_activity_at": "2026-12-24T13:47:32.724Z",
+      "last_activity_at": "2026-12-24T14:49:58.466Z",
       "title": "Swag Drop: Arcade Sticker Packs",
       "text_excerpt": "You can’t close out a Google Skills Arcade season without something new for your laptop lid—and this time, we’re throwing in something for your desk too. Meet the Arcade Sticker Packs and the Arcade Pen Set. Each A4 sheet brings together 11 precision die-cut decals celebrating Google Cloud, the Google Skills Arcade, Gemini, and the GEAR program. Printed on durable, waterproof holographic vinyl with a rainbow-shiny finish, these stickers catch the light every time you open your laptop—and feel right at home on notebooks, coffee mugs, water bottles, and travel gear. What’s on the sheet: Holographic Vinyl: A rainbow-shiny finish that catches the light from every angle. 11 Die-Cut Stickers: Individually cut so every decal peels cleanly and goes on smoothly. Full A4 Sheet: A generous collection featuring Google Cloud, Gemini, GEAR, and the Arcade program. Waterproof Durability: Made to handle daily wear, moisture, and spills on mugs, bottles, and travel gear. Strong Adhesive: Stays reliably in place on laptops, tablets, notebooks, and other smooth surfaces. Arcade Trooper & Arcade Ranger Tier Arcade Champion & Arcade Legend Tier ** Arcade Pen Set (Arcade Legend Tier Only)** It’s making a comeback! If you missed it before, this community favorite is officially returning for Legend Tier—a four-pen set in classic Google Cloud colors (blue, red, yellow, and green). Each pen has a comfortable grip, a sturdy feel, and a 0.5mm tip with quick-drying black ink that writes smoothly without smudging. Great for meeting notes, rough sketches, or just keeping a decent pen within reach. Note: Images are for reference only. The actual product may differ in shape, size, design, color, or branding. Still a few points shy of Trooper or Ranger Tier as the 2026 season winds down? You still have a path in. With the Arcade Build-a-thon Giveaway , completing and verifying the Arcade Build-a-thon: Deploy Your AI Agent course gives you an automatic one-tier bump if you already hold 18–49 or 55–74 Arcade Points (before Build-a-thon points are added). Check out the full eligibility details here. That officially wraps up the 2026 swag lineup. Keep an eye out for the Arcade Prize Counter details soon, and tell us which sticker is claiming a spot on your setup first. See you in the Cloud!",
       "event_type": "swag_drop",
@@ -853,7 +853,7 @@
         }
       ],
       "first_seen_at": "2026-12-21T15:26:31Z",
-      "last_seen_at": "2026-12-24T14:28:04Z",
+      "last_seen_at": "2026-12-24T15:27:13Z",
       "source_note": "Google Staff attribution is accepted only when the public Discourse user metadata contains the exact google_staff primary group, flair group or group membership. Generic staff/admin/moderator privileges are not treated as Google employment. Replies are discussion signals, not independent official confirmation."
     }
   ]
